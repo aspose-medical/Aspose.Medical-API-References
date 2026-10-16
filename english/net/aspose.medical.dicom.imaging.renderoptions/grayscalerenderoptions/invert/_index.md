@@ -1,7 +1,7 @@
 ---
 title: Invert
 second_title: Aspose.Medical for .NET API Reference
-description: Specifies whether a grayscale image should be rendered as inverted. Read-only Boolean.
+description: Specifies whether a grayscale image should be rendered as inverted i.e. the minimum value after the VOI transformation is displayed as white. Read-only Boolean.
 type: docs
 weight: 20
 url: /net/aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/invert/
@@ -9,7 +9,7 @@ url: /net/aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/inve
 
 ## GrayscaleRenderOptions.Invert property
 
-Specifies whether a grayscale image should be rendered as inverted. Read-only Boolean.
+Specifies whether a grayscale image should be rendered as inverted, i.e., the minimum value after the VOI transformation is displayed as white. Read-only Boolean.
 
 ```csharp
 public bool Invert { get; set; }

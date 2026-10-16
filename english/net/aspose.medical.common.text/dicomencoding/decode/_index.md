@@ -1,35 +1,17 @@
 ---
 title: Decode
 second_title: Aspose.Medical for .NET API Reference
-description: Decodes all the byte fragments in the specified Byte array into a String using a set of the given encodings.
+description: 
 type: docs
-weight: 10
+weight: 20
 url: /net/aspose.medical.common.text/dicomencoding/decode/
 ---
 
 ## DicomEncoding.Decode method
 
-Decodes all the byte fragments in the specified Byte array into a String using a set of the given *encodings*.
-
 ```csharp
 public virtual string Decode(Span<byte> data, Encoding[] encodings, ReadOnlySpan<byte> delimiters)
 ```
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| data | Span`1 | The Byte data to be decoded into a String (can be multi-charset). |
-| encodings | Encoding[] | A list of registered encodings that can be used to decode the given *data*. |
-| delimiters | ReadOnlySpan`1 | Delimiters in text values that reset the encoding. |
-
-### Return Value
-
-A String that contains the results of decoding the specified sequence of bytes.
-
-### Exceptions
-
-| exception | condition |
-| --- | --- |
-| [MedicalApiException](../../../aspose.medical.errors/medicalapiexception) | Unknown escape sequence found in the given fragment. |
 
 ### See Also
 

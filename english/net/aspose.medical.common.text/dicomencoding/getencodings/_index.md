@@ -1,27 +1,31 @@
 ---
 title: GetEncodings
 second_title: Aspose.Medical for .NET API Reference
-description: Returns a collection of Encoding corresponding to the given charsets where every charsets item is a name of the DICOM Specific Character Set.
+description: 
 type: docs
-weight: 60
+weight: 80
 url: /net/aspose.medical.common.text/dicomencoding/getencodings/
 ---
 
-## DicomEncoding.GetEncodings method
-
-Returns a collection of Encoding corresponding to the given *charsets*, where every *charsets* item is a name of the DICOM Specific Character Set.
+## GetEncodings(string[]) {#getencodings_1}
 
 ```csharp
 public Encoding[] GetEncodings(string[] charsets)
 ```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| charsets | String[] | List of DICOM Character Sets. |
+### See Also
 
-### Return Value
+* class [DicomEncoding](../../dicomencoding)
+* namespace [Aspose.Medical.Common.Text](../../dicomencoding)
+* assembly [Aspose.Medical](../../../)
 
-The collection of Encoding specified in *charsets*.
+---
+
+## GetEncodings(Span&lt;string&gt;) {#getencodings}
+
+```csharp
+public Encoding[] GetEncodings(Span<string> charsets)
+```
 
 ### See Also
 

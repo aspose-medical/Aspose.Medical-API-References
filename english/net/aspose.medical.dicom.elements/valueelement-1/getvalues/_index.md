@@ -3,7 +3,7 @@ title: GetValues
 second_title: Aspose.Medical for .NET API Reference
 description: 
 type: docs
-weight: 110
+weight: 150
 url: /net/aspose.medical.dicom.elements/valueelement-1/getvalues/
 ---
 
@@ -11,6 +11,20 @@ url: /net/aspose.medical.dicom.elements/valueelement-1/getvalues/
 
 ```csharp
 public Span<TValue> GetValues<TValue>()
+```
+
+### See Also
+
+* class [ValueElement&lt;T&gt;](../../valueelement-1)
+* namespace [Aspose.Medical.Dicom.Elements](../../valueelement-1)
+* assembly [Aspose.Medical](../../../)
+
+---
+
+## GetValues&lt;TValue&gt;(Range) {#getvalues_1}
+
+```csharp
+public Span<TValue> GetValues<TValue>(Range range)
 ```
 
 ### See Also
@@ -32,20 +46,6 @@ public Span<T> GetValues()
 ### Return Value
 
 The element's data.
-
-### See Also
-
-* class [ValueElement&lt;T&gt;](../../valueelement-1)
-* namespace [Aspose.Medical.Dicom.Elements](../../valueelement-1)
-* assembly [Aspose.Medical](../../../)
-
----
-
-## GetValues&lt;TValue&gt;(Range) {#getvalues_1}
-
-```csharp
-public Span<TValue> GetValues<TValue>(Range range)
-```
 
 ### See Also
 

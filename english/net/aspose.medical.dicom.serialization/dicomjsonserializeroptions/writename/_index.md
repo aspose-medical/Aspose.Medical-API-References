@@ -3,7 +3,7 @@ title: WriteName
 second_title: Aspose.Medical for .NET API Reference
 description: Specifies whether DICOM Tag name will be written as a distinct JSON attribute or not.
 type: docs
-weight: 80
+weight: 90
 url: /net/aspose.medical.dicom.serialization/dicomjsonserializeroptions/writename/
 ---
 
