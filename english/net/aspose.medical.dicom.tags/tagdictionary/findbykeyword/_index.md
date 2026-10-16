@@ -7,7 +7,7 @@ weight: 50
 url: /net/aspose.medical.dicom.tags/tagdictionary/findbykeyword/
 ---
 
-## TagDictionary.FindByKeyword method
+## FindByKeyword(string) {#findbykeyword_1}
 
 Returns the [`Tag`](../../tag) for a given keyword.
 
@@ -22,6 +22,21 @@ public Tag? FindByKeyword(string keyword)
 ### Return Value
 
 The matching [`Tag`](../../tag) or `null` if none is found.
+
+### See Also
+
+* class [Tag](../../tag)
+* class [TagDictionary](../../tagdictionary)
+* namespace [Aspose.Medical.Dicom.Tags](../../tagdictionary)
+* assembly [Aspose.Medical](../../../)
+
+---
+
+## FindByKeyword(ReadOnlySpan&lt;char&gt;) {#findbykeyword}
+
+```csharp
+public Tag? FindByKeyword(ReadOnlySpan<char> keyword)
+```
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: NumberHandling
 second_title: Aspose.Medical for .NET API Reference
 description: Determines how the DICOM numbers will be handled during serialization. Read-only DicomJsonNumberHandlingaspose.medical.dicom.serialization/dicomjsonnumberhandling.
 type: docs
-weight: 50
+weight: 60
 url: /net/aspose.medical.dicom.serialization/dicomjsonserializeroptions/numberhandling/
 ---
 

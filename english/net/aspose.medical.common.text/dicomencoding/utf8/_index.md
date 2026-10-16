@@ -3,7 +3,7 @@ title: UTF8
 second_title: Aspose.Medical for .NET API Reference
 description: The UTF-8 character set encoding.
 type: docs
-weight: 130
+weight: 150
 url: /net/aspose.medical.common.text/dicomencoding/utf8/
 ---
 

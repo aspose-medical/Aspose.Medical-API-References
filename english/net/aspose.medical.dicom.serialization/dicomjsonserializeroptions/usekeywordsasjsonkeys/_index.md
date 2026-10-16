@@ -3,7 +3,7 @@ title: UseKeywordsAsJsonKeys
 second_title: Aspose.Medical for .NET API Reference
 description: Indicates whether DICOM keywords are written as JSON property names instead of tag numbers.
 type: docs
-weight: 60
+weight: 70
 url: /net/aspose.medical.dicom.serialization/dicomjsonserializeroptions/usekeywordsasjsonkeys/
 ---
 

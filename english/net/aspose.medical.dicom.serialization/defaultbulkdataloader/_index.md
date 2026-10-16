@@ -27,6 +27,7 @@ public sealed class DefaultBulkDataLoader : IAsyncBulkDataLoader
 | --- | --- |
 | [GetData](../../aspose.medical.dicom.serialization/defaultbulkdataloader/getdata)(string) |  |
 | [GetDataAsync](../../aspose.medical.dicom.serialization/defaultbulkdataloader/getdataasync)(string, CancellationToken) |  |
+| [Register](../../aspose.medical.dicom.serialization/defaultbulkdataloader/register)(string) |  |
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Default
 second_title: Aspose.Medical for .NET API Reference
 description: The default DICOM character repertoire encoding.
 type: docs
-weight: 110
+weight: 130
 url: /net/aspose.medical.common.text/dicomencoding/default/
 ---
 

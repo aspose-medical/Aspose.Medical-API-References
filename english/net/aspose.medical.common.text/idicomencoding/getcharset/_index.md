@@ -3,7 +3,7 @@ title: GetCharset
 second_title: Aspose.Medical for .NET API Reference
 description: Gets the DICOM Specific Character Set value for a .NET Encoding.
 type: docs
-weight: 50
+weight: 60
 url: /net/aspose.medical.common.text/idicomencoding/getcharset/
 ---
 

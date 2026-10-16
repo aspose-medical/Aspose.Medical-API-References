@@ -3,7 +3,7 @@ title: PnmEncoding
 second_title: Aspose.Medical for .NET API Reference
 description: Specifies how pixel samples are represented in a PNM stream.
 type: docs
-weight: 3220
+weight: 4830
 url: /net/aspose.medical.imaging.codecs.pnm/pnmencoding/
 ---
 

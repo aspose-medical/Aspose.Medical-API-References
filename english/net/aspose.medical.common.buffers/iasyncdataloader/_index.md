@@ -20,6 +20,7 @@ public interface IAsyncDataLoader
 | Name | Description |
 | --- | --- |
 | [GetDataAsync](../../aspose.medical.common.buffers/iasyncdataloader/getdataasync)(string, CancellationToken) | Asynchronously resolves the complete byte content identified by *uri*. |
+| [Register](../../aspose.medical.common.buffers/iasyncdataloader/register)(string) | Registers a source URI for later resolution of its byte content. |
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: License
 second_title: Aspose.Medical for .NET API Reference
 description: Provides methods to license the component.
 type: docs
-weight: 3370
+weight: 4980
 url: /net/aspose.medical/license/
 ---
 

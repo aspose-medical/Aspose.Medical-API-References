@@ -45,6 +45,9 @@ is_root: true
 | [Aspose.Medical.Dicom.Traversal](./aspose.medical.dicom.traversal) |  |
 | [Aspose.Medical.Dicom.ValueRepresentations](./aspose.medical.dicom.valuerepresentations) |  |
 | [Aspose.Medical.Dicom.ValueValidation](./aspose.medical.dicom.valuevalidation) |  |
+| [Aspose.Medical.Dicom.Web](./aspose.medical.dicom.web) |  |
+| [Aspose.Medical.Dicom.Web.Providers](./aspose.medical.dicom.web.providers) |  |
+| [Aspose.Medical.Dicom.Web.Transactions](./aspose.medical.dicom.web.transactions) |  |
 | [Aspose.Medical.Dicom.Writers](./aspose.medical.dicom.writers) |  |
 | [Aspose.Medical.Errors](./aspose.medical.errors) |  |
 | [Aspose.Medical.Imaging](./aspose.medical.imaging) |  |

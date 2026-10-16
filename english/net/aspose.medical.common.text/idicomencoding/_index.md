@@ -15,6 +15,12 @@ Encodes and decodes DICOM character string value fields using DICOM Specific Cha
 public interface IDicomEncoding
 ```
 
+## Properties
+
+| Name | Description |
+| --- | --- |
+| [SupportedEncodings](../../aspose.medical.common.text/idicomencoding/supportedencodings) { get; } | Gets the .NET encodings registered for DICOM character sets. |
+
 ## Methods
 
 | Name | Description |
@@ -32,6 +38,7 @@ public interface IDicomEncoding
 | [GetEncodings](../../aspose.medical.common.text/idicomencoding/getencodings#getencodings_1)(string[]) | Gets the .NET encodings for a DICOM Specific Character Set value sequence. |
 | [RegisterEncoding](../../aspose.medical.common.text/idicomencoding/registerencoding)(string, string) | Registers a .NET encoding name for a DICOM Specific Character Set value. |
 | [RegisterProvider](../../aspose.medical.common.text/idicomencoding/registerprovider)(EncodingProvider) | Registers an encoding provider used to resolve additional .NET encodings. |
+| [TryGetEncoding](../../aspose.medical.common.text/idicomencoding/trygetencoding)(string, out Encoding?) | Attempts to get a supported .NET encoding for the specified character set. |
 
 ### See Also
 

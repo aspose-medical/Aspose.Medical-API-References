@@ -3,7 +3,7 @@ title: Tag
 second_title: Aspose.Medical for .NET API Reference
 description: Encapsulates DICOM Tag. https//dicom.nema.org/medical/dicom/current/output/chtml/part06/chapter_6.htmlhttps//dicom.nema.org/medical/dicom/current/output/chtml/part06/chapter_6.html.
 type: docs
-weight: 2990
+weight: 3000
 url: /net/aspose.medical.dicom.tags/tag/
 ---
 
@@ -36,6 +36,8 @@ public sealed class Tag : IComparable<Tag>, IEquatable<Tag>
 | [Equals](../../aspose.medical.dicom.tags/tag/equals#equals)(Tag) |  |
 | override [GetHashCode](../../aspose.medical.dicom.tags/tag/gethashcode)() |  |
 | override [ToString](../../aspose.medical.dicom.tags/tag/tostring)() |  |
+| static [TryParse](../../aspose.medical.dicom.tags/tag/tryparse#tryparse)(ReadOnlySpan&lt;char&gt;, out Tag?) | Attempts to parse an eight-character hexadecimal identifier or registered DICOM keyword as a tag. |
+| static [TryParse](../../aspose.medical.dicom.tags/tag/tryparse#tryparse_1)(string, out Tag?) | Attempts to parse an eight-character hexadecimal identifier or registered DICOM keyword as a tag. |
 | [operator ==](../../aspose.medical.dicom.tags/tag/op_equality) | Determines whether two specified tags have the same value. |
 | [operator !=](../../aspose.medical.dicom.tags/tag/op_inequality) | Determines whether two specified tags have different values. |
 

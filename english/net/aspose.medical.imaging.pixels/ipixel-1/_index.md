@@ -3,7 +3,7 @@ title: IPixelTSelf
 second_title: Aspose.Medical for .NET API Reference
 description: Represents an unmanaged pixel value type.
 type: docs
-weight: 3300
+weight: 4910
 url: /net/aspose.medical.imaging.pixels/ipixel-1/
 ---
 

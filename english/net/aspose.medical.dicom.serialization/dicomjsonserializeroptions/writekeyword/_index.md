@@ -3,7 +3,7 @@ title: WriteKeyword
 second_title: Aspose.Medical for .NET API Reference
 description: Specifies whether DICOM Tag keyword will be written as a distinct JSON attribute or not.
 type: docs
-weight: 70
+weight: 80
 url: /net/aspose.medical.dicom.serialization/dicomjsonserializeroptions/writekeyword/
 ---
 

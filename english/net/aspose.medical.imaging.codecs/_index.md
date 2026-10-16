@@ -3,7 +3,7 @@ title: Aspose.Medical.Imaging.Codecs
 second_title: Aspose.Medical for .NET API Reference
 description: 
 type: docs
-weight: 380
+weight: 410
 url: /net/aspose.medical.imaging.codecs/
 ---
 

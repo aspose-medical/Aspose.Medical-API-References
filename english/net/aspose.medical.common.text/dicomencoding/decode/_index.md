@@ -3,7 +3,7 @@ title: Decode
 second_title: Aspose.Medical for .NET API Reference
 description: 
 type: docs
-weight: 10
+weight: 20
 url: /net/aspose.medical.common.text/dicomencoding/decode/
 ---
 

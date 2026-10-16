@@ -3,7 +3,7 @@ title: UTF8List
 second_title: Aspose.Medical for .NET API Reference
 description: A DICOM character set sequence containing only UTF-8.
 type: docs
-weight: 140
+weight: 160
 url: /net/aspose.medical.common.text/dicomencoding/utf8list/
 ---
 

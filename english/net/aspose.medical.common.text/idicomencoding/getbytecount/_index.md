@@ -3,7 +3,7 @@ title: GetByteCount
 second_title: Aspose.Medical for .NET API Reference
 description: Calculates the encoded byte count for a DICOM character string value.
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.medical.common.text/idicomencoding/getbytecount/
 ---
 

@@ -3,7 +3,7 @@ title: GetEncodings
 second_title: Aspose.Medical for .NET API Reference
 description: 
 type: docs
-weight: 70
+weight: 80
 url: /net/aspose.medical.common.text/dicomencoding/getencodings/
 ---
 

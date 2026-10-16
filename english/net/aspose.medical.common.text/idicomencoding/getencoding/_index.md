@@ -3,7 +3,7 @@ title: GetEncoding
 second_title: Aspose.Medical for .NET API Reference
 description: Gets the .NET Encoding for a DICOM Specific Character Set value.
 type: docs
-weight: 60
+weight: 70
 url: /net/aspose.medical.common.text/idicomencoding/getencoding/
 ---
 

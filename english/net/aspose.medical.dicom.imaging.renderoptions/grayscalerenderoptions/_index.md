@@ -20,7 +20,7 @@ public sealed class GrayscaleRenderOptions
 | Name | Description |
 | --- | --- |
 | [BitDepth](../../aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/bitdepth) { get; set; } | The [`BitDepth`](../bitdepth) options used to render image (specified in DICOM Dataset). Read-only [`BitDepth`](../bitdepth). |
-| [Invert](../../aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/invert) { get; set; } | Specifies whether a grayscale image should be rendered as inverted. Read-only Boolean. |
+| [Invert](../../aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/invert) { get; set; } | Specifies whether a grayscale image should be rendered as inverted, i.e., the minimum value after the VOI transformation is displayed as white. Read-only Boolean. |
 | [RescaleIntercept](../../aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/rescaleintercept) { get; set; } | Pixel data rescale interception. Read-only Double. |
 | [RescaleSlope](../../aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/rescaleslope) { get; set; } | Pixel data rescale slope. Read-only Double. |
 | [WindowCenter](../../aspose.medical.dicom.imaging.renderoptions/grayscalerenderoptions/windowcenter) { get; set; } | Window center (horizontal). Read-only Double. |

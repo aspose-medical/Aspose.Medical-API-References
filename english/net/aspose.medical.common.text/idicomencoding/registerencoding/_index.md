@@ -3,7 +3,7 @@ title: RegisterEncoding
 second_title: Aspose.Medical for .NET API Reference
 description: Registers a .NET encoding name for a DICOM Specific Character Set value.
 type: docs
-weight: 80
+weight: 90
 url: /net/aspose.medical.common.text/idicomencoding/registerencoding/
 ---
 

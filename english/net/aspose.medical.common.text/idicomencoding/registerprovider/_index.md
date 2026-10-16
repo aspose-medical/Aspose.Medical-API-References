@@ -3,7 +3,7 @@ title: RegisterProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Registers an encoding provider used to resolve additional .NET encodings.
 type: docs
-weight: 90
+weight: 100
 url: /net/aspose.medical.common.text/idicomencoding/registerprovider/
 ---
 

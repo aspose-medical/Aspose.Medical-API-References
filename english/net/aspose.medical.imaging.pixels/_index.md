@@ -3,7 +3,7 @@ title: Aspose.Medical.Imaging.Pixels
 second_title: Aspose.Medical for .NET API Reference
 description: 
 type: docs
-weight: 400
+weight: 430
 url: /net/aspose.medical.imaging.pixels/
 ---
 

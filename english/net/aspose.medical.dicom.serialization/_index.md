@@ -25,6 +25,7 @@ url: /net/aspose.medical.dicom.serialization/
 | [IAsyncBulkDataLoader](./iasyncbulkdataloader) | Defines synchronous and asynchronous retrieval of DICOM bulk data identified by a URI or UUID reference. |
 | [IBulkDataConverter](./ibulkdataconverter) | Defines the contract for objects that allows writing DICOM Element data as a reference to a blob of data specified in the BulkData element. See: https://dicom.nema.org/medical/dicom/current/output/chtml/part19/chapter_A.html#table_A.1.5-2. |
 | [IBulkDataLoader](./ibulkdataloader) | Defines synchronous retrieval of DICOM bulk data identified by a URI or UUID reference. |
+| [IDicomSerializerOptions](./idicomserializeroptions) | Defines common options for DICOM serialization and deserialization. |
 ## Enumeration
 
 | Enumeration | Description |

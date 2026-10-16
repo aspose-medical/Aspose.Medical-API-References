@@ -19,6 +19,7 @@ public class DicomEncoding : IDicomEncoding
 
 | Name | Description |
 | --- | --- |
+| [SupportedEncodings](../../aspose.medical.common.text/dicomencoding/supportedencodings) { get; } |  |
 | static [Current](../../aspose.medical.common.text/dicomencoding/current) { get; } | Gets the current DICOM character string encoding service. |
 
 ## Methods
@@ -38,6 +39,7 @@ public class DicomEncoding : IDicomEncoding
 | [GetEncodings](../../aspose.medical.common.text/dicomencoding/getencodings#getencodings_1)(string[]) |  |
 | [RegisterEncoding](../../aspose.medical.common.text/dicomencoding/registerencoding)(string, string) |  |
 | [RegisterProvider](../../aspose.medical.common.text/dicomencoding/registerprovider)(EncodingProvider) |  |
+| [TryGetEncoding](../../aspose.medical.common.text/dicomencoding/trygetencoding)(string, out Encoding?) |  |
 
 ## Fields
 

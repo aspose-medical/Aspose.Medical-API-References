@@ -12,7 +12,7 @@ url: /net/aspose.medical.dicom.serialization/dicomjsonserializeroptions/
 Provides options that control DICOM JSON serialization and deserialization.
 
 ```csharp
-public record DicomJsonSerializerOptions
+public record DicomJsonSerializerOptions : IDicomSerializerOptions
 ```
 
 ## Constructors
@@ -28,6 +28,7 @@ public record DicomJsonSerializerOptions
 | static [Default](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/default) { get; } | Default DICOM serialization options. Read-only, [`DicomJsonSerializerOptions`](../dicomjsonserializeroptions). |
 | [BulkDataConverter](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/bulkdataconverter) { get; set; } | A converter that allows writing DICOM Element data as a BulkDataURI reference. See https://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_F.2.2.html. Read-only, [`IBulkDataConverter`](../ibulkdataconverter). |
 | [BulkDataLoader](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/bulkdataloader) { get; set; } | Gets the loader used to resolve data referenced by a Bulk Data URI. |
+| [DeferValueInitialization](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/defervalueinitialization) { get; set; } |  |
 | [NumberHandling](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/numberhandling) { get; set; } | Determines how the DICOM numbers will be handled during serialization. Read-only, [`DicomJsonNumberHandling`](../dicomjsonnumberhandling). |
 | [UseKeywordsAsJsonKeys](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/usekeywordsasjsonkeys) { get; set; } | Indicates whether DICOM keywords are written as JSON property names instead of tag numbers. |
 | [WriteKeyword](../../aspose.medical.dicom.serialization/dicomjsonserializeroptions/writekeyword) { get; set; } | Specifies whether DICOM Tag keyword will be written as a distinct JSON attribute or not. |
@@ -35,6 +36,7 @@ public record DicomJsonSerializerOptions
 
 ### See Also
 
+* interface [IDicomSerializerOptions](../idicomserializeroptions)
 * namespace [Aspose.Medical.Dicom.Serialization](../../aspose.medical.dicom.serialization)
 * assembly [Aspose.Medical](../../)
 

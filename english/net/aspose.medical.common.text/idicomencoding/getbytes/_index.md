@@ -3,7 +3,7 @@ title: GetBytes
 second_title: Aspose.Medical for .NET API Reference
 description: Encodes a DICOM character string value into an even-length byte array.
 type: docs
-weight: 40
+weight: 50
 url: /net/aspose.medical.common.text/idicomencoding/getbytes/
 ---
 

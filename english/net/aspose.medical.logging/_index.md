@@ -3,7 +3,7 @@ title: Aspose.Medical.Logging
 second_title: Aspose.Medical for .NET API Reference
 description: 
 type: docs
-weight: 410
+weight: 440
 url: /net/aspose.medical.logging/
 ---
 

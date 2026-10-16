@@ -3,7 +3,7 @@ title: ISaveDicomOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Options that control how a DicomFile../aspose.medical.dicom/dicomfile is saved.
 type: docs
-weight: 3130
+weight: 4740
 url: /net/aspose.medical.dicom.writers/isavedicomoptions/
 ---
 

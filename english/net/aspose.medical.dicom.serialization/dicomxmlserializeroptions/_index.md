@@ -12,7 +12,7 @@ url: /net/aspose.medical.dicom.serialization/dicomxmlserializeroptions/
 Provides options for serializing and deserializing DICOM Native XML documents.
 
 ```csharp
-public record DicomXmlSerializerOptions
+public record DicomXmlSerializerOptions : IDicomSerializerOptions
 ```
 
 ## Constructors
@@ -28,9 +28,11 @@ public record DicomXmlSerializerOptions
 | static [Default](../../aspose.medical.dicom.serialization/dicomxmlserializeroptions/default) { get; } | Gets the default DICOM Native XML serialization options. |
 | [BulkDataConverter](../../aspose.medical.dicom.serialization/dicomxmlserializeroptions/bulkdataconverter) { get; set; } | Gets the converter that selects element values to write as Bulk Data URI references. |
 | [BulkDataLoader](../../aspose.medical.dicom.serialization/dicomxmlserializeroptions/bulkdataloader) { get; set; } | Gets the loader used to resolve data referenced by a Bulk Data element. |
+| [DeferValueInitialization](../../aspose.medical.dicom.serialization/dicomxmlserializeroptions/defervalueinitialization) { get; set; } |  |
 
 ### See Also
 
+* interface [IDicomSerializerOptions](../idicomserializeroptions)
 * namespace [Aspose.Medical.Dicom.Serialization](../../aspose.medical.dicom.serialization)
 * assembly [Aspose.Medical](../../)
 

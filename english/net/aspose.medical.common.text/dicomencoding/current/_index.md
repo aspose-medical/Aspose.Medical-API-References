@@ -3,7 +3,7 @@ title: Current
 second_title: Aspose.Medical for .NET API Reference
 description: Gets the current DICOM character string encoding service.
 type: docs
-weight: 100
+weight: 120
 url: /net/aspose.medical.common.text/dicomencoding/current/
 ---
 
