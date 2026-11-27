@@ -3,7 +3,7 @@ title: SubscribeWorklist
 second_title: Aspose.Medical for .NET API Reference
 description: Subscribes to the global UPS worklist.
 type: docs
-weight: 4630
+weight: 4660
 url: /net/aspose.medical.dicom.web.transactions/subscribeworklist/
 ---
 

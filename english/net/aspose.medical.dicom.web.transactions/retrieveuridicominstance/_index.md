@@ -3,7 +3,7 @@ title: RetrieveUriDicomInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a DICOM instance through WADO-URI.
 type: docs
-weight: 4420
+weight: 4450
 url: /net/aspose.medical.dicom.web.transactions/retrieveuridicominstance/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebRouteCatalog
 second_title: Aspose.Medical for .NET API Reference
 description: Provides the complete standard route inventory used by the DICOMweb client dispatcher and capabilities response.
 type: docs
-weight: 3500
+weight: 3530
 url: /net/aspose.medical.dicom.web/dicomwebroutecatalog/
 ---
 

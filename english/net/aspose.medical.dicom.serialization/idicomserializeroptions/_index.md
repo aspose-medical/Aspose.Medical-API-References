@@ -3,7 +3,7 @@ title: IDicomSerializerOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Defines common options for DICOM serialization and deserialization.
 type: docs
-weight: 2980
+weight: 3010
 url: /net/aspose.medical.dicom.serialization/idicomserializeroptions/
 ---
 

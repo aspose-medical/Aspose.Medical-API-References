@@ -3,7 +3,7 @@ title: DicomWebRenderingParameters
 second_title: Aspose.Medical for .NET API Reference
 description: Provides validated access to common rendered thumbnail MPR and 3D-volume query parameters.
 type: docs
-weight: 3420
+weight: 3450
 url: /net/aspose.medical.dicom.web/dicomwebrenderingparameters/
 ---
 

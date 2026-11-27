@@ -3,7 +3,7 @@ title: DicomWebMediaTypes
 second_title: Aspose.Medical for .NET API Reference
 description: Defines media types assigned to DICOMweb representations.
 type: docs
-weight: 3310
+weight: 3340
 url: /net/aspose.medical.dicom.web/dicomwebmediatypes/
 ---
 

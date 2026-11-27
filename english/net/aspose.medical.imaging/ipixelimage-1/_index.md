@@ -3,7 +3,7 @@ title: IPixelImageTPixel
 second_title: Aspose.Medical for .NET API Reference
 description: Represents a raster image with a known pixel value type.
 type: docs
-weight: 4860
+weight: 4940
 url: /net/aspose.medical.imaging/ipixelimage-1/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebCapabilitiesOperations
 second_title: Aspose.Medical for .NET API Reference
 description: Provides operations for retrieving DICOMweb service capabilities.
 type: docs
-weight: 3180
+weight: 3210
 url: /net/aspose.medical.dicom.web/dicomwebcapabilitiesoperations/
 ---
 

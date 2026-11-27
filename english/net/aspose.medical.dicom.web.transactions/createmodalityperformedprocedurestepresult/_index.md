@@ -3,7 +3,7 @@ title: CreateModalityPerformedProcedureStepResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains an optional status report returned after MPPS creation.
 type: docs
-weight: 3980
+weight: 4010
 url: /net/aspose.medical.dicom.web.transactions/createmodalityperformedprocedurestepresult/
 ---
 

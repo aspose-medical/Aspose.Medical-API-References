@@ -3,7 +3,7 @@ title: RetrieveStudyMetadata
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves study metadata.
 type: docs
-weight: 4390
+weight: 4420
 url: /net/aspose.medical.dicom.web.transactions/retrievestudymetadata/
 ---
 

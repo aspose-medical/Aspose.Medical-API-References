@@ -3,7 +3,7 @@ title: DicomWebWorklistOperations
 second_title: Aspose.Medical for .NET API Reference
 description: Provides UPS-RS workitem subscription and notification operations.
 type: docs
-weight: 3600
+weight: 3630
 url: /net/aspose.medical.dicom.web/dicomwebworklistoperations/
 ---
 

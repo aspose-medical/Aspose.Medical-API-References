@@ -3,7 +3,7 @@ title: DicomWebWorklistEventPublisher
 second_title: Aspose.Medical for .NET API Reference
 description: Publishes UPS SCP lifecycle events while leaving recipient persistence and delivery to the subscription provider.
 type: docs
-weight: 3590
+weight: 3620
 url: /net/aspose.medical.dicom.web/dicomwebworklisteventpublisher/
 ---
 

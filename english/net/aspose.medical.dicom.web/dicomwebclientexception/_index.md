@@ -3,7 +3,7 @@ title: DicomWebClientException
 second_title: Aspose.Medical for .NET API Reference
 description: Reports an unsuccessful typed DICOMweb operation with its HTTP response and captured error payload.
 type: docs
-weight: 3200
+weight: 3230
 url: /net/aspose.medical.dicom.web/dicomwebclientexception/
 ---
 
@@ -22,6 +22,11 @@ public sealed class DicomWebClientException : HttpRequestException
 | [IsResponseBodyComplete](../../aspose.medical.dicom.web/dicomwebclientexception/isresponsebodycomplete) { get; } | Gets whether the entire response payload was captured. |
 | [Response](../../aspose.medical.dicom.web/dicomwebclientexception/response) { get; } | Gets the HTTP status and headers returned by the server. |
 | [ResponseBody](../../aspose.medical.dicom.web/dicomwebclientexception/responsebody) { get; } | Gets the captured response payload, which may be incomplete when reading stops early. |
+| [ResponseDataset](../../aspose.medical.dicom.web/dicomwebclientexception/responsedataset) { get; } | Gets the parsed DICOM Store failure report from an HTTP 409 response. Returns `null` when no complete, supported report could be parsed. |
+
+### Remarks
+
+When reading the response body or parsing a Store failure report fails, InnerException contains the cause.
 
 ### See Also
 

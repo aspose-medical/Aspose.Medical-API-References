@@ -3,7 +3,7 @@ title: RetrieveStudy
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all instances in a study.
 type: docs
-weight: 4370
+weight: 4400
 url: /net/aspose.medical.dicom.web.transactions/retrievestudy/
 ---
 

@@ -3,7 +3,7 @@ title: ReadDicomFileAsync
 second_title: Aspose.Medical for .NET API Reference
 description: Reads a single DICOM Part 10 file from the payload.
 type: docs
-weight: 90
+weight: 100
 url: /net/aspose.medical.dicom.web/dicomwebpayloadreader/readdicomfileasync/
 ---
 

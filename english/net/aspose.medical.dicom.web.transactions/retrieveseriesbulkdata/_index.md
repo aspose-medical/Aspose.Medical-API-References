@@ -3,7 +3,7 @@ title: RetrieveSeriesBulkData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all bulk data in a series.
 type: docs
-weight: 4330
+weight: 4360
 url: /net/aspose.medical.dicom.web.transactions/retrieveseriesbulkdata/
 ---
 

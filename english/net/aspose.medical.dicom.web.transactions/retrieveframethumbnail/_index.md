@@ -3,7 +3,7 @@ title: RetrieveFrameThumbnail
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a frame thumbnail.
 type: docs
-weight: 4080
+weight: 4110
 url: /net/aspose.medical.dicom.web.transactions/retrieveframethumbnail/
 ---
 

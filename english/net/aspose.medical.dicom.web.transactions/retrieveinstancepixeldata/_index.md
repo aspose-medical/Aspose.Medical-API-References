@@ -3,7 +3,7 @@ title: RetrieveInstancePixelData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves instance pixel data.
 type: docs
-weight: 4130
+weight: 4160
 url: /net/aspose.medical.dicom.web.transactions/retrieveinstancepixeldata/
 ---
 

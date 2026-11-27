@@ -3,7 +3,7 @@ title: DicomWebNotificationSession
 second_title: Aspose.Medical for .NET API Reference
 description: Represents an application-approved UPS notification session.
 type: docs
-weight: 3360
+weight: 3390
 url: /net/aspose.medical.dicom.web/dicomwebnotificationsession/
 ---
 

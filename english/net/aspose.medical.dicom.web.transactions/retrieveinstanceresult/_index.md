@@ -3,7 +3,7 @@ title: RetrieveInstanceResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains one retrieved DICOM instance.
 type: docs
-weight: 4140
+weight: 4170
 url: /net/aspose.medical.dicom.web.transactions/retrieveinstanceresult/
 ---
 

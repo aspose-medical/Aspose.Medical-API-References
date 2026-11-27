@@ -3,7 +3,7 @@ title: DicomWebException
 second_title: Aspose.Medical for .NET API Reference
 description: Represents a request failure that maps to a specific HTTP status without terminating the host.
 type: docs
-weight: 3290
+weight: 3320
 url: /net/aspose.medical.dicom.web/dicomwebexception/
 ---
 

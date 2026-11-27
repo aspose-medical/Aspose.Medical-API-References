@@ -15,6 +15,12 @@ Gets the loader used to resolve external bulk data references while reading DICO
 public IAsyncBulkDataLoader? BulkDataLoader { get; set; }
 ```
 
+### Remarks
+
+A response that refers to external bulk data (`BulkDataURI`) cannot be read when no loader is set, and servers normally return such references in study, series and instance metadata. The loader states what the application wants to do with the referenced values: set [`Instance`](../../../aspose.medical.dicom.serialization/discardingbulkdataloader/instance) to read the metadata and replace the referenced values with empty ones, or set a loader that retrieves them.
+
+The metadata retrievals do not call the loader while they read the response. They call it when [`BootstrapAsync`](../../../aspose.medical.dicom/dataset/bootstrapasync) or the `BootstrapAsync` method of an element is called, so the loader and the resources it uses, such as an HTTP client that carries the authorization, must stay usable until then.
+
 ### See Also
 
 * interface [IAsyncBulkDataLoader](../../../aspose.medical.dicom.serialization/iasyncbulkdataloader)

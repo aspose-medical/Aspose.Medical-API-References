@@ -3,7 +3,7 @@ title: RetrieveBulkData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves bulk data referenced by an opaque Bulk Data URI.
 type: docs
-weight: 4060
+weight: 4090
 url: /net/aspose.medical.dicom.web.transactions/retrievebulkdata/
 ---
 

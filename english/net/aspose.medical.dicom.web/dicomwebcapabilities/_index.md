@@ -3,7 +3,7 @@ title: DicomWebCapabilities
 second_title: Aspose.Medical for .NET API Reference
 description: Generates WADL XML and its standard JSON representation from the immutable application route snapshot.
 type: docs
-weight: 3170
+weight: 3200
 url: /net/aspose.medical.dicom.web/dicomwebcapabilities/
 ---
 

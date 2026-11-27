@@ -3,7 +3,7 @@ title: RetrieveInstanceMetadata
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves instance metadata.
 type: docs
-weight: 4120
+weight: 4150
 url: /net/aspose.medical.dicom.web.transactions/retrieveinstancemetadata/
 ---
 

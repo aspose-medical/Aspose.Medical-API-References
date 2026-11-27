@@ -3,7 +3,7 @@ title: ReadDicomPipeOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Options for reading from a PipeReader.
 type: docs
-weight: 2860
+weight: 2880
 url: /net/aspose.medical.dicom.readers/readdicompipeoptions/
 ---
 

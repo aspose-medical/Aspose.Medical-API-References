@@ -3,7 +3,7 @@ title: DicomJsonSerializerOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Provides options that control DICOM JSON serialization and deserialization.
 type: docs
-weight: 2920
+weight: 2940
 url: /net/aspose.medical.dicom.serialization/dicomjsonserializeroptions/
 ---
 

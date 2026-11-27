@@ -3,7 +3,7 @@ title: DicomWebClientOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Configures URI resolution and inbound limits for a DICOMweb user agent.
 type: docs
-weight: 3210
+weight: 3240
 url: /net/aspose.medical.dicom.web/dicomwebclientoptions/
 ---
 

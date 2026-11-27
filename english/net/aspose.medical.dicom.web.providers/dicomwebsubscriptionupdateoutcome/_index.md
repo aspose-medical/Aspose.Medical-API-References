@@ -3,7 +3,7 @@ title: DicomWebSubscriptionUpdateOutcome
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies the outcome of creating or replacing a UPS subscription.
 type: docs
-weight: 3820
+weight: 3850
 url: /net/aspose.medical.dicom.web.providers/dicomwebsubscriptionupdateoutcome/
 ---
 

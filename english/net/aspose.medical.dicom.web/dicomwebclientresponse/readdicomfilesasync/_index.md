@@ -3,7 +3,7 @@ title: ReadDicomFilesAsync
 second_title: Aspose.Medical for .NET API Reference
 description: Streams DICOM Part 10 instances from a single-part or multipart retrieval response.
 type: docs
-weight: 120
+weight: 130
 url: /net/aspose.medical.dicom.web/dicomwebclientresponse/readdicomfilesasync/
 ---
 

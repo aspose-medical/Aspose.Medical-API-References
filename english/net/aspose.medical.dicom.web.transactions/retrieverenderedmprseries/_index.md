@@ -3,7 +3,7 @@ title: RetrieveRenderedMprSeries
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves an MPR volume rendering of a series.
 type: docs
-weight: 4280
+weight: 4310
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedmprseries/
 ---
 

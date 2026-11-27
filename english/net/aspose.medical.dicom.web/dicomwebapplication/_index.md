@@ -3,7 +3,7 @@ title: DicomWebApplication
 second_title: Aspose.Medical for .NET API Reference
 description: Resolves dispatches and formats DICOMweb requests without owning an HTTP listener.
 type: docs
-weight: 3140
+weight: 3170
 url: /net/aspose.medical.dicom.web/dicomwebapplication/
 ---
 

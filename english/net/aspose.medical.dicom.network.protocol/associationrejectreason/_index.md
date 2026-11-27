@@ -3,7 +3,7 @@ title: AssociationRejectReason
 second_title: Aspose.Medical for .NET API Reference
 description: Enumerates the specific reason code for an A-ASSOCIATE rejection.
 type: docs
-weight: 2400
+weight: 2420
 url: /net/aspose.medical.dicom.network.protocol/associationrejectreason/
 ---
 

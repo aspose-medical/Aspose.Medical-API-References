@@ -3,7 +3,7 @@ title: MetaInformation
 second_title: Aspose.Medical for .NET API Reference
 description: Representation of the file meta information in a DICOM file. https//dicom.nema.org/dicom/2013/output/chtml/part10/chapter_7.htmltable_7.1-1https//dicom.nema.org/dicom/2013/output/chtml/part10/chapter_7.htmltable_7.1-1.
 type: docs
-weight: 1260
+weight: 1280
 url: /net/aspose.medical.dicom/metainformation/
 ---
 
@@ -51,6 +51,7 @@ public sealed class MetaInformation : Dataset
 | [AddOrUpdate&lt;T&gt;](../../aspose.medical.dicom/dataset/addorupdate)(Tag, T[]?) | Adds single DICOM element to the dataset if the element with the *tag* is not presented in the dataset or updates element value with the same tag. |
 | [AddOrUpdate&lt;T&gt;](../../aspose.medical.dicom/dataset/addorupdate)(Tag, ValueRepresentation, Span&lt;T&gt;) | Adds single DICOM element to the dataset if the element with the *tag* is not presented in the dataset or updates element value with the same tag. |
 | [AddOrUpdateRange](../../aspose.medical.dicom/dataset/addorupdaterange)(IEnumerable&lt;IElement&gt;) | Adds the given elements to the dataset. If an element with the [`Tag`](../../aspose.medical.dicom.elements/ielement/tag) is not presented in the dataset, then adds the element; otherwise, updates element's value with the same tag. |
+| [BootstrapAsync](../../aspose.medical.dicom/dataset/bootstrapasync)(CancellationToken) | Asynchronously initializes deferred values backed by asynchronous sources in this dataset and its nested datasets. |
 | [Contains](../../aspose.medical.dicom/dataset/contains)(Tag) | Determines whether the DICOM dataset contains an element with the specified tag. |
 | [EnumerateGroup](../../aspose.medical.dicom/dataset/enumerategroup)(ushort) | Enumerates DICOM elements for the given group. |
 | [FindValues&lt;T&gt;](../../aspose.medical.dicom/dataset/findvalues)(Tag) | Returns the element values of the specified *tag* if the element exists in the dataset; otherwise, empty set. |

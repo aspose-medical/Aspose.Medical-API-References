@@ -3,7 +3,7 @@ title: RetrieveFrames
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves selected frames.
 type: docs
-weight: 4090
+weight: 4120
 url: /net/aspose.medical.dicom.web.transactions/retrieveframes/
 ---
 

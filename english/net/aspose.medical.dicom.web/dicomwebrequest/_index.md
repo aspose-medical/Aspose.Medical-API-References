@@ -3,7 +3,7 @@ title: DicomWebRequest
 second_title: Aspose.Medical for .NET API Reference
 description: Represents one inbound DICOMweb HTTP transaction after host-level transport processing.
 type: docs
-weight: 3430
+weight: 3460
 url: /net/aspose.medical.dicom.web/dicomwebrequest/
 ---
 

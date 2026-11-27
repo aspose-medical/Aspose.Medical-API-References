@@ -3,7 +3,7 @@ title: UnsubscribeWorklist
 second_title: Aspose.Medical for .NET API Reference
 description: Unsubscribes from the global UPS worklist.
 type: docs
-weight: 4680
+weight: 4710
 url: /net/aspose.medical.dicom.web.transactions/unsubscribeworklist/
 ---
 

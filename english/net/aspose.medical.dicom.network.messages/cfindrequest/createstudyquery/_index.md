@@ -21,7 +21,7 @@ public static CFindRequest CreateStudyQuery(string? patientId, string? patientNa
 | --- | --- | --- |
 | patientId | String | Patient ID to match, or `null` for any. |
 | patientName | String | Patient name to match, or `null` for any. |
-| studyDateTime | Nullable`1 | Study date/time range filter, or `null` for any. |
+| studyDateTime | Nullable`1 | Inclusive study date/time range, or `null` for any. If the range contains representable timestamps on more than one date, the request matches by Study Date and requests Study Time in the response. To enforce a partial first or last day, compare the returned Study Date and Study Time with the range bounds. |
 | accession | String | Accession number to match, or `null` for any. |
 | studyId | String | Study ID to match, or `null` for any. |
 | modalitiesInStudy | String | Modalities filter, or `null` for any. |
@@ -31,6 +31,12 @@ public static CFindRequest CreateStudyQuery(string? patientId, string? patientNa
 ### Return Value
 
 A configured C-FIND request for study-level query.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | The minimum of *studyDateTime* exceeds its maximum, or no timestamp within the inclusive range falls on a whole microsecond. Study Time (TM) permits at most six fractional-second digits under [DICOM PS3.5 Table 6.2-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part05/sect_6.2.html#table_6.2-1). For example, a range from 100 ns through 900 ns after the same whole second contains no such timestamp. |
 
 ### See Also
 

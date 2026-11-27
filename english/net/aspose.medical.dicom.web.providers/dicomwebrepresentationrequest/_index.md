@@ -3,7 +3,7 @@ title: DicomWebRepresentationRequest
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies a non-instance representation requested from an application-specific producer.
 type: docs
-weight: 3650
+weight: 3680
 url: /net/aspose.medical.dicom.web.providers/dicomwebrepresentationrequest/
 ---
 

@@ -3,7 +3,7 @@ title: RetrieveRendered3DInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a 3D volume rendering of an instance.
 type: docs
-weight: 4210
+weight: 4240
 url: /net/aspose.medical.dicom.web.transactions/retrieverendered3dinstance/
 ---
 

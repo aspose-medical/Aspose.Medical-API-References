@@ -3,7 +3,7 @@ title: DicomWebSearchMatch
 second_title: Aspose.Medical for .NET API Reference
 description: Represents one node in a compiled DICOMweb matching predicate.
 type: docs
-weight: 3720
+weight: 3750
 url: /net/aspose.medical.dicom.web.providers/dicomwebsearchmatch/
 ---
 

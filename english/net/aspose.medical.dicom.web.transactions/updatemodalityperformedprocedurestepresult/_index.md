@@ -3,7 +3,7 @@ title: UpdateModalityPerformedProcedureStepResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains an optional status report returned after an MPPS update.
 type: docs
-weight: 4700
+weight: 4730
 url: /net/aspose.medical.dicom.web.transactions/updatemodalityperformedprocedurestepresult/
 ---
 

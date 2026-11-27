@@ -23,6 +23,12 @@ public PixelImage<Bgra32> RenderImage(int frameIndex = 0)
 
 The rendered image.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [MedicalApiException](../../../aspose.medical.errors/medicalapiexception) | The instance has no frames ([`NumberOfFrames`](../numberofframes) is less than `1`), or the frame cannot be decoded or rendered. |
+
 ### See Also
 
 * class [PixelImage&lt;TPixel&gt;](../../../aspose.medical.imaging/pixelimage-1)
@@ -49,6 +55,16 @@ public PixelImage<Bgra32> RenderImage(RenderOptions options, int frameIndex = 0)
 ### Return Value
 
 The rendered pixel image.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [MedicalApiException](../../../aspose.medical.errors/medicalapiexception) | The instance has no frames ([`NumberOfFrames`](../numberofframes) is less than `1`), the frame cannot be decoded or rendered, [`WindowIndex`](../../../aspose.medical.dicom.imaging.options/renderoptions/windowindex) does not select a usable stored window of a MONOCHROME1 or MONOCHROME2 image, or the frame scaled to [`Viewport`](../../../aspose.medical.dicom.imaging.options/renderoptions/viewport) has more pixels than one pixel buffer can hold. |
+
+### Remarks
+
+[`Window`](../../../aspose.medical.dicom.imaging.options/renderoptions/window) and [`WindowIndex`](../../../aspose.medical.dicom.imaging.options/renderoptions/windowindex) select the VOI transformation of greyscale images, and [`Viewport`](../../../aspose.medical.dicom.imaging.options/renderoptions/viewport) scales the rendered frame, overlays included, before the evaluation watermark is applied. Without a license the image carries the evaluation watermark in its centre: white text with a black outline, so a greyscale frame stays greyscale. An image too small for a legible text gets the words "Evaluation only" or, below about 100 pixels, two diagonal lines.
 
 ### See Also
 

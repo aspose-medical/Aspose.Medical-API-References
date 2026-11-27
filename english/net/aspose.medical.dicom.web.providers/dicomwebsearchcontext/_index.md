@@ -3,7 +3,7 @@ title: DicomWebSearchContext
 second_title: Aspose.Medical for .NET API Reference
 description: Provides a compiled DICOM search and its target resource to a backend provider.
 type: docs
-weight: 3680
+weight: 3710
 url: /net/aspose.medical.dicom.web.providers/dicomwebsearchcontext/
 ---
 

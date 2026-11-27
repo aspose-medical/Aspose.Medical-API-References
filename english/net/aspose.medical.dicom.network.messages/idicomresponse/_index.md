@@ -3,7 +3,7 @@ title: IDicomResponse
 second_title: Aspose.Medical for .NET API Reference
 description: Represents a DIMSE response message returned by an SCP.
 type: docs
-weight: 2040
+weight: 2060
 url: /net/aspose.medical.dicom.network.messages/idicomresponse/
 ---
 

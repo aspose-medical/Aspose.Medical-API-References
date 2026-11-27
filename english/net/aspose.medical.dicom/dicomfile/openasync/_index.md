@@ -3,7 +3,7 @@ title: OpenAsync
 second_title: Aspose.Medical for .NET API Reference
 description: Asynchronously reads a DICOM file from a Pipe and returns the DicomFileaspose.medical.dicom/dicomfile.
 type: docs
-weight: 100
+weight: 140
 url: /net/aspose.medical.dicom/dicomfile/openasync/
 ---
 

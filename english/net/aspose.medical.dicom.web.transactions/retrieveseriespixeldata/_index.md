@@ -3,7 +3,7 @@ title: RetrieveSeriesPixelData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all pixel data in a series.
 type: docs
-weight: 4350
+weight: 4380
 url: /net/aspose.medical.dicom.web.transactions/retrieveseriespixeldata/
 ---
 

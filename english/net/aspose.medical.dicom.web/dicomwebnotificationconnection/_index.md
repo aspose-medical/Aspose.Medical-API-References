@@ -3,7 +3,7 @@ title: DicomWebNotificationConnection
 second_title: Aspose.Medical for .NET API Reference
 description: Receives ordered UPS event reports from a standard DICOMweb notification WebSocket.
 type: docs
-weight: 3350
+weight: 3380
 url: /net/aspose.medical.dicom.web/dicomwebnotificationconnection/
 ---
 

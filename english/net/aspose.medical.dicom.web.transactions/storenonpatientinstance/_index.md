@@ -3,7 +3,7 @@ title: StoreNonPatientInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Stores one non-patient instance at a specified UID.
 type: docs
-weight: 4580
+weight: 4610
 url: /net/aspose.medical.dicom.web.transactions/storenonpatientinstance/
 ---
 

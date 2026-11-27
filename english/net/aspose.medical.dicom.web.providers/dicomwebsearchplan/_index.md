@@ -3,7 +3,7 @@ title: DicomWebSearchPlan
 second_title: Aspose.Medical for .NET API Reference
 description: Represents validated DICOM matching projection and pagination semantics for one search.
 type: docs
-weight: 3730
+weight: 3760
 url: /net/aspose.medical.dicom.web.providers/dicomwebsearchplan/
 ---
 

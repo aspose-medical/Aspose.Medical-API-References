@@ -3,7 +3,7 @@ title: DicomWebModalityPerformedProcedureStepOperations
 second_title: Aspose.Medical for .NET API Reference
 description: Provides modality performed procedure step operations.
 type: docs
-weight: 3320
+weight: 3350
 url: /net/aspose.medical.dicom.web/dicomwebmodalityperformedprocedurestepoperations/
 ---
 

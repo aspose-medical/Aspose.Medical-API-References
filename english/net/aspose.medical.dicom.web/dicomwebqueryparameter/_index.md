@@ -3,7 +3,7 @@ title: DicomWebQueryParameter
 second_title: Aspose.Medical for .NET API Reference
 description: Represents one occurrence of a case-sensitive DICOMweb query parameter.
 type: docs
-weight: 3390
+weight: 3420
 url: /net/aspose.medical.dicom.web/dicomwebqueryparameter/
 ---
 

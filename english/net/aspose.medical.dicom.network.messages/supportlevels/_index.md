@@ -3,7 +3,7 @@ title: SupportLevels
 second_title: Aspose.Medical for .NET API Reference
 description: Describes how the SCP handles different SOP Classes.
 type: docs
-weight: 2220
+weight: 2240
 url: /net/aspose.medical.dicom.network.messages/supportlevels/
 ---
 

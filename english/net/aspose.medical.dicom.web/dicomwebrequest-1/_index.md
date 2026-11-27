@@ -3,7 +3,7 @@ title: DicomWebRequestTTransaction
 second_title: Aspose.Medical for .NET API Reference
 description: Carries a resolved DICOMweb request over the Communication route for one standard transaction.
 type: docs
-weight: 3460
+weight: 3490
 url: /net/aspose.medical.dicom.web/dicomwebrequest-1/
 ---
 

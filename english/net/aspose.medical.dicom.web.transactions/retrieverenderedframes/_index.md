@@ -3,7 +3,7 @@ title: RetrieveRenderedFrames
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves rendered frames.
 type: docs
-weight: 4240
+weight: 4270
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedframes/
 ---
 

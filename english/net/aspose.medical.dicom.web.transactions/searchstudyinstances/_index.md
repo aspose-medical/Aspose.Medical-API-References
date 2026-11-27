@@ -3,7 +3,7 @@ title: SearchStudyInstances
 second_title: Aspose.Medical for .NET API Reference
 description: Searches the instances in a study.
 type: docs
-weight: 4520
+weight: 4550
 url: /net/aspose.medical.dicom.web.transactions/searchstudyinstances/
 ---
 

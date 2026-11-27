@@ -3,7 +3,7 @@ title: IDicomWebNonPatientInstanceProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Supplies persistence and query candidates for standardized Non-Patient Instance categories.
 type: docs
-weight: 3870
+weight: 3900
 url: /net/aspose.medical.dicom.web.providers/idicomwebnonpatientinstanceprovider/
 ---
 

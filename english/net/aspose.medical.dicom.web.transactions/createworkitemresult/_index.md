@@ -3,7 +3,7 @@ title: CreateWorkitemResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains an optional UPS status report returned after creation.
 type: docs
-weight: 4000
+weight: 4030
 url: /net/aspose.medical.dicom.web.transactions/createworkitemresult/
 ---
 

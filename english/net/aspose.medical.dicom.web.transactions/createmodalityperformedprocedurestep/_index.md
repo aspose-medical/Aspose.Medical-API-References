@@ -3,7 +3,7 @@ title: CreateModalityPerformedProcedureStep
 second_title: Aspose.Medical for .NET API Reference
 description: Creates a modality performed procedure step.
 type: docs
-weight: 3970
+weight: 4000
 url: /net/aspose.medical.dicom.web.transactions/createmodalityperformedprocedurestep/
 ---
 

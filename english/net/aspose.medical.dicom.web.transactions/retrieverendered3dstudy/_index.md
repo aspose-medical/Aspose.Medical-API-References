@@ -3,7 +3,7 @@ title: RetrieveRendered3DStudy
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a 3D volume rendering of a study.
 type: docs
-weight: 4230
+weight: 4260
 url: /net/aspose.medical.dicom.web.transactions/retrieverendered3dstudy/
 ---
 

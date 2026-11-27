@@ -3,7 +3,7 @@ title: DicomWebRetrieveOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Configures representation negotiation and query parameters for a DICOMweb retrieve operation.
 type: docs
-weight: 3480
+weight: 3510
 url: /net/aspose.medical.dicom.web/dicomwebretrieveoptions/
 ---
 

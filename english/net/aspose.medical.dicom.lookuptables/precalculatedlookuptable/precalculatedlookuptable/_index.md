@@ -21,6 +21,12 @@ public PrecalculatedLookUpTable(ILookUpTable lut, int minValue, int maxValue)
 | minValue | Int32 | Minimum mapped value (pixel). |
 | maxValue | Int32 | Maximum mapped value (pixel). |
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentOutOfRangeException | *maxValue* is less than *minValue*, or the range has more values than a table can hold. |
+
 ### See Also
 
 * interface [ILookUpTable](../../ilookuptable)

@@ -3,7 +3,7 @@ title: StoreStudyInstances
 second_title: Aspose.Medical for .NET API Reference
 description: Stores instances in a specified study.
 type: docs
-weight: 4600
+weight: 4630
 url: /net/aspose.medical.dicom.web.transactions/storestudyinstances/
 ---
 

@@ -3,7 +3,7 @@ title: RetrieveSeries
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all instances in a series.
 type: docs
-weight: 4320
+weight: 4350
 url: /net/aspose.medical.dicom.web.transactions/retrieveseries/
 ---
 

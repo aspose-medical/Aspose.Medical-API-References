@@ -1,7 +1,7 @@
 ---
 title: DateRange
 second_title: Aspose.Medical for .NET API Reference
-description: Creates a default instance of the DateRangeaspose.medical.dicom.elements/daterange staring from MinValue till MaxValue.
+description: Creates a range with both ends open.
 type: docs
 weight: 10
 url: /net/aspose.medical.dicom.elements/daterange/daterange/
@@ -9,7 +9,7 @@ url: /net/aspose.medical.dicom.elements/daterange/daterange/
 
 ## DateRange constructor
 
-Creates a default instance of the [`DateRange`](../../daterange) staring from MinValue till MaxValue.
+Creates a range with both ends open.
 
 ```csharp
 public DateRange()

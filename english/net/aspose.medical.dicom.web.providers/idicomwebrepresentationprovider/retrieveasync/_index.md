@@ -29,7 +29,7 @@ The selected media type, response headers, and encoded items in response order.
 
 ### Remarks
 
-The default implementation renders single-frame images or explicitly selected frames as JPEG and applies the requested quality. Viewport, request window overrides, and ICC profile conversion require an implementation override. Unsupported annotations are reported in a Warning header. Other formats, including PNG and GIF, require an override. For thumbnails, the built-in policy selects the first image instance with Burned In Annotation (0028,0301) and Recognizable Visual Features (0028,0302) both set to `NO`. It returns one image from the first requested frame or frame 1, without overlays. This relies on accurate source metadata; other instances require an override. Thumbnail overrides must ensure that their output contains no patient-identifying information.
+The default implementation renders single-frame images or explicitly selected frames as JPEG and applies the requested quality. Viewport, request window overrides, ICC profile conversion, and images with more than 65500 rows or columns require an implementation override. Unsupported annotations are reported in a Warning header. Other formats, including PNG and GIF, require an override. For thumbnails, the built-in policy selects the first image instance with Burned In Annotation (0028,0301) and Recognizable Visual Features (0028,0302) both set to `NO` and at most 65500 rows and columns. It returns one image from the first requested frame or frame 1, without overlays. This relies on accurate source metadata; other instances require an override. Thumbnail overrides must ensure that their output contains no patient-identifying information.
 
 ### See Also
 

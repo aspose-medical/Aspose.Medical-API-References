@@ -3,7 +3,7 @@ title: PixelRowsActionTPixelTState
 second_title: Aspose.Medical for .NET API Reference
 description: Represents a callback that receives synchronous access to an images pixel rows together with application-defined state.
 type: docs
-weight: 4890
+weight: 4970
 url: /net/aspose.medical.imaging/pixelrowsaction-2/
 ---
 

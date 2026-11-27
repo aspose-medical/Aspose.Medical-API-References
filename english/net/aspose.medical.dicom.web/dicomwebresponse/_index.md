@@ -3,7 +3,7 @@ title: DicomWebResponse
 second_title: Aspose.Medical for .NET API Reference
 description: Represents the HTTP response produced for one DICOMweb request.
 type: docs
-weight: 3470
+weight: 3500
 url: /net/aspose.medical.dicom.web/dicomwebresponse/
 ---
 

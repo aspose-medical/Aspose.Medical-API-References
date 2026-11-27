@@ -3,7 +3,7 @@ title: DicomWebClient
 second_title: Aspose.Medical for .NET API Reference
 description: Sends standard DICOMweb transactions through an application-configured HttpClient.
 type: docs
-weight: 3190
+weight: 3220
 url: /net/aspose.medical.dicom.web/dicomwebclient/
 ---
 

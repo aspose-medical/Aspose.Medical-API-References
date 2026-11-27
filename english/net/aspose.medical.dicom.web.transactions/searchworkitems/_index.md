@@ -3,7 +3,7 @@ title: SearchWorkitems
 second_title: Aspose.Medical for .NET API Reference
 description: Searches UPS workitems.
 type: docs
-weight: 4550
+weight: 4580
 url: /net/aspose.medical.dicom.web.transactions/searchworkitems/
 ---
 

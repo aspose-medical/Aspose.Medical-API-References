@@ -3,7 +3,7 @@ title: StoreInstancesResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains the STOW-RS storage response dataset.
 type: docs
-weight: 4570
+weight: 4600
 url: /net/aspose.medical.dicom.web.transactions/storeinstancesresult/
 ---
 

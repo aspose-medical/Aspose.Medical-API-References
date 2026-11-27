@@ -3,7 +3,7 @@ title: PixelImageTPixel
 second_title: Aspose.Medical for .NET API Reference
 description: Represents a raster image with a known pixel value type.
 type: docs
-weight: 4870
+weight: 4950
 url: /net/aspose.medical.imaging/pixelimage-1/
 ---
 
@@ -47,9 +47,14 @@ public sealed class PixelImage<TPixel> : IPixelImage<TPixel>
 | [CopyPixelsTo](../../aspose.medical.imaging/pixelimage`1/copypixelsto#copypixelsto)(Span&lt;byte&gt;) |  |
 | [CopyPixelsTo](../../aspose.medical.imaging/pixelimage`1/copypixelsto#copypixelsto_1)(Span&lt;TPixel&gt;) |  |
 | [Dispose](../../aspose.medical.imaging/pixelimage`1/dispose)() |  |
+| [Save](../../aspose.medical.imaging/pixelimage`1/save#save)(string) | Saves the image to a file; the format is taken from the file extension. |
+| [Save&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/save#save_1)(Stream, TEncoder) | Writes the encoded image to a stream using the specified encoder. |
+| [Save&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/save#save_2)(string, TEncoder) | Saves the image to a file using the specified encoder. |
 | [SaveAsPnmAsync](../../aspose.medical.imaging/pixelimage`1/saveaspnmasync)(string, CancellationToken) | Saves the image as a binary PPM image with 8-bit RGB samples. |
-| [SaveAsync&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/saveasync#saveasync)(PipeWriter, TEncoder, CancellationToken) | Writes the encoded image to a pipe writer using the specified encoder. |
-| [SaveAsync&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/saveasync#saveasync_1)(string, TEncoder, CancellationToken) | Saves the image to a file using the specified encoder. |
+| [SaveAsync](../../aspose.medical.imaging/pixelimage`1/saveasync#saveasync)(string, CancellationToken) | Saves the image to a file; the format is taken from the file extension. |
+| [SaveAsync&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/saveasync#saveasync_1)(PipeWriter, TEncoder, CancellationToken) | Writes the encoded image to a pipe writer using the specified encoder. |
+| [SaveAsync&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/saveasync#saveasync_2)(Stream, TEncoder, CancellationToken) | Writes the encoded image to a stream using the specified encoder. |
+| [SaveAsync&lt;TEncoder&gt;](../../aspose.medical.imaging/pixelimage`1/saveasync#saveasync_3)(string, TEncoder, CancellationToken) | Saves the image to a file using the specified encoder. |
 | override [ToString](../../aspose.medical.imaging/pixelimage`1/tostring)() |  |
 
 ### See Also

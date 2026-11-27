@@ -3,7 +3,7 @@ title: RetrieveCapabilities
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves the machine-readable service capabilities.
 type: docs
-weight: 4070
+weight: 4100
 url: /net/aspose.medical.dicom.web.transactions/retrievecapabilities/
 ---
 

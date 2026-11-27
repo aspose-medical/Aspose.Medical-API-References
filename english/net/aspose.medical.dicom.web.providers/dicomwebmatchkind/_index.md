@@ -3,7 +3,7 @@ title: DicomWebMatchKind
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies the DICOM matching rule compiled for one search key.
 type: docs
-weight: 3640
+weight: 3670
 url: /net/aspose.medical.dicom.web.providers/dicomwebmatchkind/
 ---
 

@@ -3,7 +3,7 @@ title: RetrieveSeriesThumbnail
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a series thumbnail.
 type: docs
-weight: 4360
+weight: 4390
 url: /net/aspose.medical.dicom.web.transactions/retrieveseriesthumbnail/
 ---
 

@@ -3,7 +3,7 @@ title: BitDepth
 second_title: Aspose.Medical for .NET API Reference
 description: Provides Bit depth information for image rendering process from a DICOM Dataset.
 type: docs
-weight: 1060
+weight: 1070
 url: /net/aspose.medical.dicom.imaging.renderoptions/bitdepth/
 ---
 

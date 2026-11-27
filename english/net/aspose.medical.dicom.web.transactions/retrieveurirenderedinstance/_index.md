@@ -3,7 +3,7 @@ title: RetrieveUriRenderedInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a rendered instance through WADO-URI.
 type: docs
-weight: 4440
+weight: 4470
 url: /net/aspose.medical.dicom.web.transactions/retrieveurirenderedinstance/
 ---
 

@@ -26,6 +26,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(DicomFil
 
 The server response describing the storage result.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
+
 ### See Also
 
 * class [DicomWebClientResult&lt;T&gt;](../../dicomwebclientresult-1)
@@ -57,6 +63,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(
 ### Return Value
 
 The server response describing the storage result.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
 
 ### See Also
 
@@ -90,6 +102,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(
 
 The server response describing the storage result.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
+
 ### See Also
 
 * class [DicomWebClientResult&lt;T&gt;](../../dicomwebclientresult-1)
@@ -120,6 +138,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(DicomWeb
 ### Return Value
 
 The server response describing the storage result.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
 
 ### See Also
 

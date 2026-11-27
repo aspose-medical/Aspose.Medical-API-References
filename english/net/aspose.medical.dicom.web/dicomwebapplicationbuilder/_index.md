@@ -3,7 +3,7 @@ title: DicomWebApplicationBuilder
 second_title: Aspose.Medical for .NET API Reference
 description: Configures an HTTP-host-neutral DICOMweb application before it is built.
 type: docs
-weight: 3150
+weight: 3180
 url: /net/aspose.medical.dicom.web/dicomwebapplicationbuilder/
 ---
 

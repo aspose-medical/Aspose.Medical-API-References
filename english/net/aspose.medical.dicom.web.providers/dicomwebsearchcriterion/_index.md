@@ -3,7 +3,7 @@ title: DicomWebSearchCriterion
 second_title: Aspose.Medical for .NET API Reference
 description: Describes one normalized DICOM matching criterion.
 type: docs
-weight: 3690
+weight: 3720
 url: /net/aspose.medical.dicom.web.providers/dicomwebsearchcriterion/
 ---
 

@@ -31,6 +31,12 @@ public static CFindRequest CreateWorklistQuery(string? patientId, string? patien
 
 A configured C-FIND request for Modality Worklist query.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | The minimum of *scheduledDateTime* exceeds its maximum, or no timestamp within the inclusive range falls on a whole microsecond. Scheduled Procedure Step Start Time (TM) permits at most six fractional-second digits under [DICOM PS3.5 Table 6.2-1](https://dicom.nema.org/medical/dicom/current/output/chtml/part05/sect_6.2.html#table_6.2-1). For example, a range from 100 ns through 900 ns after the same whole second contains no such timestamp. |
+
 ### See Also
 
 * struct [DateRange](../../../aspose.medical.dicom.elements/daterange)

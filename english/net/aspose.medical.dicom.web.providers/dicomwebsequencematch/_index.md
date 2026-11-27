@@ -3,7 +3,7 @@ title: DicomWebSequenceMatch
 second_title: Aspose.Medical for .NET API Reference
 description: Requires at least one item of the tagged sequence to satisfy all nested matches.
 type: docs
-weight: 3740
+weight: 3770
 url: /net/aspose.medical.dicom.web.providers/dicomwebsequencematch/
 ---
 

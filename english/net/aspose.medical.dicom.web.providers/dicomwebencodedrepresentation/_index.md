@@ -3,7 +3,7 @@ title: DicomWebEncodedRepresentation
 second_title: Aspose.Medical for .NET API Reference
 description: Contains one application-specific encoded representation item before DICOMweb response packaging.
 type: docs
-weight: 3630
+weight: 3660
 url: /net/aspose.medical.dicom.web.providers/dicomwebencodedrepresentation/
 ---
 

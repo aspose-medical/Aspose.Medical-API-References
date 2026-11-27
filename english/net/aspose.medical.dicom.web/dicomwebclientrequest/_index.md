@@ -3,7 +3,7 @@ title: DicomWebClientRequest
 second_title: Aspose.Medical for .NET API Reference
 description: Describes one outbound standard DICOMweb transaction before URI expansion and HTTP serialization.
 type: docs
-weight: 3220
+weight: 3250
 url: /net/aspose.medical.dicom.web/dicomwebclientrequest/
 ---
 

@@ -3,7 +3,7 @@ title: CreateWorkitem
 second_title: Aspose.Medical for .NET API Reference
 description: Creates a UPS workitem.
 type: docs
-weight: 3990
+weight: 4020
 url: /net/aspose.medical.dicom.web.transactions/createworkitem/
 ---
 

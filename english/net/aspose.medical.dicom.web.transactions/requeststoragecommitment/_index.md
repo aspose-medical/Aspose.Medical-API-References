@@ -3,7 +3,7 @@ title: RequestStorageCommitment
 second_title: Aspose.Medical for .NET API Reference
 description: Requests storage commitment.
 type: docs
-weight: 4020
+weight: 4050
 url: /net/aspose.medical.dicom.web.transactions/requeststoragecommitment/
 ---
 

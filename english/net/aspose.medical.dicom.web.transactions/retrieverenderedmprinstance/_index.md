@@ -3,7 +3,7 @@ title: RetrieveRenderedMprInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves an MPR volume rendering of an instance.
 type: docs
-weight: 4270
+weight: 4300
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedmprinstance/
 ---
 

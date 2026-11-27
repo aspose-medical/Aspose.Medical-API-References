@@ -3,7 +3,7 @@ title: DicomXmlSerializerOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Provides options for serializing and deserializing DICOM Native XML documents.
 type: docs
-weight: 2940
+weight: 2960
 url: /net/aspose.medical.dicom.serialization/dicomxmlserializeroptions/
 ---
 

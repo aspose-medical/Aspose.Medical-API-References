@@ -3,7 +3,7 @@ title: ReadOptionalDatasetAsync
 second_title: Aspose.Medical for .NET API Reference
 description: Reads a single DICOM metadata dataset or returns an empty dataset when the payload has no bytes.
 type: docs
-weight: 110
+weight: 120
 url: /net/aspose.medical.dicom.web/dicomwebpayloadreader/readoptionaldatasetasync/
 ---
 

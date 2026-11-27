@@ -3,7 +3,7 @@ title: UpdateWorkitem
 second_title: Aspose.Medical for .NET API Reference
 description: Updates a UPS workitem.
 type: docs
-weight: 4710
+weight: 4740
 url: /net/aspose.medical.dicom.web.transactions/updateworkitem/
 ---
 

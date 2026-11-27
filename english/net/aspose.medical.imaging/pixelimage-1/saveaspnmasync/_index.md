@@ -3,7 +3,7 @@ title: SaveAsPnmAsync
 second_title: Aspose.Medical for .NET API Reference
 description: Saves the image as a binary PPM image with 8-bit RGB samples.
 type: docs
-weight: 100
+weight: 110
 url: /net/aspose.medical.imaging/pixelimage-1/saveaspnmasync/
 ---
 
@@ -12,7 +12,7 @@ url: /net/aspose.medical.imaging/pixelimage-1/saveaspnmasync/
 Saves the image as a binary PPM image with 8-bit RGB samples.
 
 ```csharp
-public ValueTask SaveAsPnmAsync(string path, CancellationToken cancellationToken)
+public ValueTask SaveAsPnmAsync(string path, CancellationToken cancellationToken = default)
 ```
 
 | Parameter | Type | Description |
@@ -23,6 +23,10 @@ public ValueTask SaveAsPnmAsync(string path, CancellationToken cancellationToken
 ### Return Value
 
 A task that completes when the image has been written.
+
+### Remarks
+
+Without a license the image is written with the evaluation watermark, as by the other encoders of this library; see [`Save`](../save).
 
 ### See Also
 

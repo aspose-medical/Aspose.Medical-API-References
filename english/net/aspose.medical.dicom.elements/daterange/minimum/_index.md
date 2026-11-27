@@ -1,7 +1,7 @@
 ---
 title: Minimum
 second_title: Aspose.Medical for .NET API Reference
-description: Minimum value in a range inclusive. If not specified then shall match all moments subsequent to and including Maximumaspose.medical.dicom.elements/daterange/maximum. Read / Write DateTimeaspose.medical.dicom.elements/datetime.
+description: The inclusive lower bound. MinValue represents an open lower bound.
 type: docs
 weight: 40
 url: /net/aspose.medical.dicom.elements/daterange/minimum/
@@ -9,7 +9,7 @@ url: /net/aspose.medical.dicom.elements/daterange/minimum/
 
 ## DateRange.Minimum property
 
-Minimum value in a range, inclusive. If not specified, then shall match all moments subsequent to and including [`Maximum`](../maximum). Read / Write [`DateTime`](../../datetime).
+The inclusive lower bound. MinValue represents an open lower bound.
 
 ```csharp
 public DateTime Minimum { get; set; }

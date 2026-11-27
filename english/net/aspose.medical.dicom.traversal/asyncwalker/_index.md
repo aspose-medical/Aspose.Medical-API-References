@@ -3,7 +3,7 @@ title: AsyncWalker
 second_title: Aspose.Medical for .NET API Reference
 description: Represents an extensible asynchronous visitor that traverses a DICOM file or dataset and its nested datasets in depth-first order using Task-based visit operations.
 type: docs
-weight: 3060
+weight: 3090
 url: /net/aspose.medical.dicom.traversal/asyncwalker/
 ---
 

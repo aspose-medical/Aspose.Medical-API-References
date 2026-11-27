@@ -3,7 +3,7 @@ title: RetrieveStudyThumbnail
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a study thumbnail.
 type: docs
-weight: 4410
+weight: 4440
 url: /net/aspose.medical.dicom.web.transactions/retrievestudythumbnail/
 ---
 

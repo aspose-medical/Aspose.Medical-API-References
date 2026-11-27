@@ -3,7 +3,7 @@ title: DicomWebPayloadReader
 second_title: Aspose.Medical for .NET API Reference
 description: Reads DICOMweb payload representations from a forward-only byte pipe.
 type: docs
-weight: 3380
+weight: 3410
 url: /net/aspose.medical.dicom.web/dicomwebpayloadreader/
 ---
 
@@ -44,6 +44,7 @@ public sealed class DicomWebPayloadReader : IAsyncDisposable, IDisposable
 | [DisposeAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/disposeasync)() |  |
 | [ReadDatasetAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/readdatasetasync)(CancellationToken) | Reads a single DICOM metadata dataset from a JSON, XML, or multipart payload. |
 | [ReadDatasetsAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/readdatasetsasync)(CancellationToken) | Reads DICOM metadata datasets from a JSON array, XML document, or multipart payload. |
+| [ReadDatasetsLazyAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/readdatasetslazyasync)(CancellationToken) | Reads metadata datasets, deferring external value initialization in single-part JSON and XML payloads. |
 | [ReadDicomFileAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/readdicomfileasync)(CancellationToken) | Reads a single DICOM Part 10 file from the payload. |
 | [ReadDicomFilesAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/readdicomfilesasync)(CancellationToken) | Reads DICOM Part 10 files from a single-part or multipart payload. |
 | [ReadOptionalDatasetAsync](../../aspose.medical.dicom.web/dicomwebpayloadreader/readoptionaldatasetasync)(CancellationToken) | Reads a single DICOM metadata dataset, or returns an empty dataset when the payload has no bytes. |

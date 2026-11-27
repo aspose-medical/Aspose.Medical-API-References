@@ -3,7 +3,7 @@ title: RetrieveRendered3DSeries
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a 3D volume rendering of a series.
 type: docs
-weight: 4220
+weight: 4250
 url: /net/aspose.medical.dicom.web.transactions/retrieverendered3dseries/
 ---
 
