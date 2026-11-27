@@ -3,7 +3,7 @@ title: DicomWebRequestPath
 second_title: Aspose.Medical for .NET API Reference
 description: Preserves a request resource path together with its escaping state.
 type: docs
-weight: 3450
+weight: 3480
 url: /net/aspose.medical.dicom.web/dicomwebrequestpath/
 ---
 

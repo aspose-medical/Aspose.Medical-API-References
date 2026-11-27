@@ -3,7 +3,7 @@ title: DicomWebSubscription
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies the resource selected by a UPS subscription.
 type: docs
-weight: 3810
+weight: 3840
 url: /net/aspose.medical.dicom.web.providers/dicomwebsubscription/
 ---
 

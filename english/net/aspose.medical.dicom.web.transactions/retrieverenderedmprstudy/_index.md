@@ -3,7 +3,7 @@ title: RetrieveRenderedMprStudy
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves an MPR volume rendering of a study.
 type: docs
-weight: 4290
+weight: 4320
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedmprstudy/
 ---
 

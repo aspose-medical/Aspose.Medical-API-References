@@ -3,7 +3,7 @@ title: DicomWebContent
 second_title: Aspose.Medical for .NET API Reference
 description: Represents an asynchronously written HTTP payload and its media type.
 type: docs
-weight: 3270
+weight: 3300
 url: /net/aspose.medical.dicom.web/dicomwebcontent/
 ---
 

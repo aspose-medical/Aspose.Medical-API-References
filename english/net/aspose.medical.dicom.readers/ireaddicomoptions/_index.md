@@ -3,7 +3,7 @@ title: IReadDicomOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Common options for reading DICOM.
 type: docs
-weight: 2820
+weight: 2840
 url: /net/aspose.medical.dicom.readers/ireaddicomoptions/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebRequestOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Configures query parameters and headers for a DICOMweb operation.
 type: docs
-weight: 3440
+weight: 3470
 url: /net/aspose.medical.dicom.web/dicomwebrequestoptions/
 ---
 

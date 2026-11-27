@@ -3,7 +3,7 @@ title: DicomXmlSerializer
 second_title: Aspose.Medical for .NET API Reference
 description: Provides conversion between Dataset../aspose.medical.dicom/dataset instances and Native DICOM Model XML documents.
 type: docs
-weight: 2930
+weight: 2950
 url: /net/aspose.medical.dicom.serialization/dicomxmlserializer/
 ---
 

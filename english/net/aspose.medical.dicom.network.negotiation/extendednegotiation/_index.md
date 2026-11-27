@@ -3,7 +3,7 @@ title: ExtendedNegotiation
 second_title: Aspose.Medical for .NET API Reference
 description: Represents immutable configuration for SOP Class Extended Negotiation or SOP Class Common Extended Negotiation.
 type: docs
-weight: 2300
+weight: 2320
 url: /net/aspose.medical.dicom.network.negotiation/extendednegotiation/
 ---
 

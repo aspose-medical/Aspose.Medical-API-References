@@ -3,7 +3,7 @@ title: IDicomWebMppsProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Persists Modality Performed Procedure Steps while the built-in engine owns MPPS state validation.
 type: docs
-weight: 3860
+weight: 3890
 url: /net/aspose.medical.dicom.web.providers/idicomwebmppsprovider/
 ---
 

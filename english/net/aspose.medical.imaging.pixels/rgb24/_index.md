@@ -3,7 +3,7 @@ title: Rgb24
 second_title: Aspose.Medical for .NET API Reference
 description: Pixel value that stores red green and blue 8-bit components.
 type: docs
-weight: 4960
+weight: 5040
 url: /net/aspose.medical.imaging.pixels/rgb24/
 ---
 

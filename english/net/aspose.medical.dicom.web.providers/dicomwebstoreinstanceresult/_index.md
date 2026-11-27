@@ -3,7 +3,7 @@ title: DicomWebStoreInstanceResult
 second_title: Aspose.Medical for .NET API Reference
 description: Describes the backend outcome for one instance in a Store transaction.
 type: docs
-weight: 3790
+weight: 3820
 url: /net/aspose.medical.dicom.web.providers/dicomwebstoreinstanceresult/
 ---
 

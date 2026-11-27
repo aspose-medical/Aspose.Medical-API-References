@@ -3,7 +3,7 @@ title: DicomWebUriOperations
 second_title: Aspose.Medical for .NET API Reference
 description: Provides WADO-URI retrieve operations.
 type: docs
-weight: 3580
+weight: 3610
 url: /net/aspose.medical.dicom.web/dicomweburioperations/
 ---
 

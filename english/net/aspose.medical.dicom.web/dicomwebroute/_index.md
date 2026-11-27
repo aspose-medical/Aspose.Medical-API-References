@@ -3,7 +3,7 @@ title: DicomWebRoute
 second_title: Aspose.Medical for .NET API Reference
 description: Describes the HTTP method URI template media types and service identity of a DICOMweb transaction.
 type: docs
-weight: 3490
+weight: 3520
 url: /net/aspose.medical.dicom.web/dicomwebroute/
 ---
 

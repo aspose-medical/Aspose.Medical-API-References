@@ -3,7 +3,7 @@ title: RetrieveInstanceThumbnail
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves an instance thumbnail.
 type: docs
-weight: 4150
+weight: 4180
 url: /net/aspose.medical.dicom.web.transactions/retrieveinstancethumbnail/
 ---
 

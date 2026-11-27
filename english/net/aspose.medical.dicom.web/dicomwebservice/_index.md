@@ -3,7 +3,7 @@ title: DicomWebService
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies a service family defined by DICOM PS3.18.
 type: docs
-weight: 3530
+weight: 3560
 url: /net/aspose.medical.dicom.web/dicomwebservice/
 ---
 

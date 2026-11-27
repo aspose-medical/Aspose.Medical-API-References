@@ -3,7 +3,7 @@ title: IAsyncBulkDataLoader
 second_title: Aspose.Medical for .NET API Reference
 description: Defines synchronous and asynchronous retrieval of DICOM bulk data identified by a URI or UUID reference.
 type: docs
-weight: 2950
+weight: 2980
 url: /net/aspose.medical.dicom.serialization/iasyncbulkdataloader/
 ---
 

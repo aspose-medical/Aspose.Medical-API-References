@@ -3,7 +3,7 @@ title: RetrieveNonPatientInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves one non-patient instance.
 type: docs
-weight: 4180
+weight: 4210
 url: /net/aspose.medical.dicom.web.transactions/retrievenonpatientinstance/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebStorageCommitment
 second_title: Aspose.Medical for .NET API Reference
 description: Describes a storage commitment request result independently of backend storage.
 type: docs
-weight: 3770
+weight: 3800
 url: /net/aspose.medical.dicom.web.providers/dicomwebstoragecommitment/
 ---
 

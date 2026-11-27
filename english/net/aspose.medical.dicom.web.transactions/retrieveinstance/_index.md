@@ -3,7 +3,7 @@ title: RetrieveInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves an instance.
 type: docs
-weight: 4100
+weight: 4130
 url: /net/aspose.medical.dicom.web.transactions/retrieveinstance/
 ---
 

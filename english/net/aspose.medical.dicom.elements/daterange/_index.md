@@ -49,14 +49,14 @@ public struct DateRange : IEquatable<DateRange>
 
 | Name | Description |
 | --- | --- |
-| [DateRange](daterange)() | Creates a default instance of the [`DateRange`](../daterange) staring from MinValue till MaxValue. |
+| [DateRange](daterange)() | Creates a range with both ends open. |
 
 ## Properties
 
 | Name | Description |
 | --- | --- |
-| [Maximum](../../aspose.medical.dicom.elements/daterange/maximum) { get; set; } | Maximum value in a range, inclusive. If not specified, then shall match all moments prior to and including [`Minimum`](./minimum). Read / Write [`DateTime`](../datetime). |
-| [Minimum](../../aspose.medical.dicom.elements/daterange/minimum) { get; set; } | Minimum value in a range, inclusive. If not specified, then shall match all moments subsequent to and including [`Maximum`](./maximum). Read / Write [`DateTime`](../datetime). |
+| [Maximum](../../aspose.medical.dicom.elements/daterange/maximum) { get; set; } | The inclusive upper bound. MaxValue represents an open upper bound. |
+| [Minimum](../../aspose.medical.dicom.elements/daterange/minimum) { get; set; } | The inclusive lower bound. MinValue represents an open lower bound. |
 
 ## Methods
 
@@ -74,7 +74,7 @@ public struct DateRange : IEquatable<DateRange>
 
 | Name | Description |
 | --- | --- |
-| static readonly [Default](../../aspose.medical.dicom.elements/daterange/default) | The default value of the date range staring from MinValue till MaxValue . |
+| static readonly [Default](../../aspose.medical.dicom.elements/daterange/default) | A range with both ends open. |
 
 ### See Also
 

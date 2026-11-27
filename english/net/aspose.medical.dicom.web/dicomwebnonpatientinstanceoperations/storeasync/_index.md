@@ -28,6 +28,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(string c
 
 The server response.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
+
 ### See Also
 
 * class [DicomWebClientResult&lt;T&gt;](../../dicomwebclientresult-1)
@@ -60,6 +66,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(string c
 ### Return Value
 
 The server response.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
 
 ### See Also
 
@@ -94,6 +106,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(string c
 
 The server response.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
+
 ### See Also
 
 * class [DicomWebClientResult&lt;T&gt;](../../dicomwebclientresult-1)
@@ -126,6 +144,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(string c
 ### Return Value
 
 The server response.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
 
 ### See Also
 
@@ -161,6 +185,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(string c
 
 The server response.
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
+
 ### See Also
 
 * class [DicomWebClientResult&lt;T&gt;](../../dicomwebclientresult-1)
@@ -194,6 +224,12 @@ public ValueTask<DicomWebClientResult<StoreInstancesResult>> StoreAsync(string c
 ### Return Value
 
 The server response.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [DicomWebClientException](../../dicomwebclientexception) | The server returns an unsuccessful HTTP status. For HTTP 409, [`ResponseDataset`](../../dicomwebclientexception/responsedataset) contains the Store failure report when it can be parsed. |
 
 ### See Also
 

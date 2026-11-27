@@ -3,7 +3,7 @@ title: SearchStudySeries
 second_title: Aspose.Medical for .NET API Reference
 description: Searches the series in a study.
 type: docs
-weight: 4530
+weight: 4560
 url: /net/aspose.medical.dicom.web.transactions/searchstudyseries/
 ---
 

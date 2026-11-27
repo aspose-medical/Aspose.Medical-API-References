@@ -3,7 +3,7 @@ title: CStoreRequest
 second_title: Aspose.Medical for .NET API Reference
 description: Represents a C-STORE request used to store a DICOM dataset on a remote SCP.
 type: docs
-weight: 1940
+weight: 1960
 url: /net/aspose.medical.dicom.network.messages/cstorerequest/
 ---
 

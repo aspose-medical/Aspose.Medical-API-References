@@ -18,6 +18,7 @@ url: /net/aspose.medical.dicom.serialization/
 | [DicomJsonSerializerOptions](./dicomjsonserializeroptions) | Provides options that control DICOM JSON serialization and deserialization. |
 | [DicomXmlSerializer](./dicomxmlserializer) | Provides conversion between [`Dataset`](../aspose.medical.dicom/dataset) instances and Native DICOM Model XML documents. |
 | [DicomXmlSerializerOptions](./dicomxmlserializeroptions) | Provides options for serializing and deserializing DICOM Native XML documents. |
+| [DiscardingBulkDataLoader](./discardingbulkdataloader) | Supplies empty values in place of externally referenced DICOM bulk data without accessing the referenced sources. |
 ## Interfaces
 
 | Interface | Description |

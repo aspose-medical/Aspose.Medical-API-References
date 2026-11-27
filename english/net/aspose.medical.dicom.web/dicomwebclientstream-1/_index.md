@@ -3,7 +3,7 @@ title: DicomWebClientStreamT
 second_title: Aspose.Medical for .NET API Reference
 description: Owns a streamed DICOMweb response and exposes its semantic items as a single asynchronous sequence.
 type: docs
-weight: 3260
+weight: 3290
 url: /net/aspose.medical.dicom.web/dicomwebclientstream-1/
 ---
 

@@ -3,7 +3,7 @@ title: RetrieveWorkitemResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains a UPS workitem.
 type: docs
-weight: 4460
+weight: 4490
 url: /net/aspose.medical.dicom.web.transactions/retrieveworkitemresult/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebSearchOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Configures common DICOMweb search controls matching keys and response negotiation.
 type: docs
-weight: 3510
+weight: 3540
 url: /net/aspose.medical.dicom.web/dicomwebsearchoptions/
 ---
 

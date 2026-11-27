@@ -3,7 +3,7 @@ title: RetrieveStudyPixelData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all pixel data in a study.
 type: docs
-weight: 4400
+weight: 4430
 url: /net/aspose.medical.dicom.web.transactions/retrievestudypixeldata/
 ---
 

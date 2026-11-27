@@ -3,7 +3,7 @@ title: DicomWebPathEncoding
 second_title: Aspose.Medical for .NET API Reference
 description: Specifies whether percent sequences in a resource path represent escapes or literal text.
 type: docs
-weight: 3370
+weight: 3400
 url: /net/aspose.medical.dicom.web/dicomwebpathencoding/
 ---
 

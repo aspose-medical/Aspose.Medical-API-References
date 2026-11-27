@@ -3,7 +3,7 @@ title: DicomWebApplicationResult
 second_title: Aspose.Medical for .NET API Reference
 description: Distinguishes an HTTP response from a UPS notification session that the host must expose over WebSocket.
 type: docs
-weight: 3160
+weight: 3190
 url: /net/aspose.medical.dicom.web/dicomwebapplicationresult/
 ---
 

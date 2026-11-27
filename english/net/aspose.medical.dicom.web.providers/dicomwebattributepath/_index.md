@@ -3,7 +3,7 @@ title: DicomWebAttributePath
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies a DICOM attribute including nested sequence attributes.
 type: docs
-weight: 3610
+weight: 3640
 url: /net/aspose.medical.dicom.web.providers/dicomwebattributepath/
 ---
 

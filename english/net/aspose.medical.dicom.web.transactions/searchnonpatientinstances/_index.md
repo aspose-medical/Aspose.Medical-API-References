@@ -3,7 +3,7 @@ title: SearchNonPatientInstances
 second_title: Aspose.Medical for .NET API Reference
 description: Searches a category of non-patient instances.
 type: docs
-weight: 4490
+weight: 4520
 url: /net/aspose.medical.dicom.web.transactions/searchnonpatientinstances/
 ---
 

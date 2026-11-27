@@ -3,7 +3,7 @@ title: IDicomWebSubscriptionProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Persists UPS subscriptions and supplies notification events to WebSocket sessions.
 type: docs
-weight: 3910
+weight: 3940
 url: /net/aspose.medical.dicom.web.providers/idicomwebsubscriptionprovider/
 ---
 

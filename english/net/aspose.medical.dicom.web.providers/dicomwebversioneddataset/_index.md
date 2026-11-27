@@ -3,7 +3,7 @@ title: DicomWebVersionedDataset
 second_title: Aspose.Medical for .NET API Reference
 description: Contains a stored workflow dataset and the opaque revision used for atomic replacement.
 type: docs
-weight: 3840
+weight: 3870
 url: /net/aspose.medical.dicom.web.providers/dicomwebversioneddataset/
 ---
 

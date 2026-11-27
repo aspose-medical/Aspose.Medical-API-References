@@ -3,7 +3,7 @@ title: SuspendWorklistSubscription
 second_title: Aspose.Medical for .NET API Reference
 description: Suspends the global UPS worklist subscription.
 type: docs
-weight: 4650
+weight: 4680
 url: /net/aspose.medical.dicom.web.transactions/suspendworklistsubscription/
 ---
 

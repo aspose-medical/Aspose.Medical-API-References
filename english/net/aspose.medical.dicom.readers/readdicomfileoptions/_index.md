@@ -3,7 +3,7 @@ title: ReadDicomFileOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Options for reading from a file path.
 type: docs
-weight: 2850
+weight: 2870
 url: /net/aspose.medical.dicom.readers/readdicomfileoptions/
 ---
 

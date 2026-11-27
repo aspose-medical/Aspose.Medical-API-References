@@ -3,7 +3,7 @@ title: IDicomWebStudiesProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Supplies persistence and query candidates for the standard Studies Service engine.
 type: docs
-weight: 3900
+weight: 3930
 url: /net/aspose.medical.dicom.web.providers/idicomwebstudiesprovider/
 ---
 

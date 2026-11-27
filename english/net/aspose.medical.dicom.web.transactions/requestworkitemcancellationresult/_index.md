@@ -3,7 +3,7 @@ title: RequestWorkitemCancellationResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains an optional UPS status report returned for a cancellation request.
 type: docs
-weight: 4050
+weight: 4080
 url: /net/aspose.medical.dicom.web.transactions/requestworkitemcancellationresult/
 ---
 

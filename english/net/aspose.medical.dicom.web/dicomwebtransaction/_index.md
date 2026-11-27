@@ -3,7 +3,7 @@ title: DicomWebTransaction
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies a standard DICOMweb transaction and supplies its typed dispatch contract.
 type: docs
-weight: 3560
+weight: 3590
 url: /net/aspose.medical.dicom.web/dicomwebtransaction/
 ---
 

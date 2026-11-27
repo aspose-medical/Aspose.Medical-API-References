@@ -28,6 +28,9 @@ public record RenderOptions
 | static [Default](../../aspose.medical.dicom.imaging.options/renderoptions/default) { get; } | Default [`RenderOptions`](../renderoptions). Read-only [`RenderOptions`](../renderoptions). |
 | [OverlayColor](../../aspose.medical.dicom.imaging.options/renderoptions/overlaycolor) { get; set; } | The color used for displaying DICOM overlays. Default is white ([`White`](../../aspose.medical.imaging.pixels/bgra32/white)). Read-only [`Bgra32`](../../aspose.medical.imaging.pixels/bgra32) |
 | [ShowOverlays](../../aspose.medical.dicom.imaging.options/renderoptions/showoverlays) { get; set; } | Specifies whether overlays have to be rendered or not. Default is . Read-only Boolean. |
+| [Viewport](../../aspose.medical.dicom.imaging.options/renderoptions/viewport) { get; set; } | Gets the size the rendered frame is scaled to fit, keeping its aspect ratio. The default is `null`: the frame is rendered at its own size. |
+| [Window](../../aspose.medical.dicom.imaging.options/renderoptions/window) { get; set; } | Gets the VOI window that replaces the windows and the VOI LUT stored in the instance. The default is `null`: the stored VOI transformation is used. |
+| [WindowIndex](../../aspose.medical.dicom.imaging.options/renderoptions/windowindex) { get; set; } | Gets the zero-based index of the stored Window Center (0028,1050) and Window Width (0028,1051) pair to use, or `null` for the stored VOI transformation the instance prefers. The default is `null`. |
 
 ### See Also
 

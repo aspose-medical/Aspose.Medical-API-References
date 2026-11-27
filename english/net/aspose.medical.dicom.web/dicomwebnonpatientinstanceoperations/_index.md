@@ -3,7 +3,7 @@ title: DicomWebNonPatientInstanceOperations
 second_title: Aspose.Medical for .NET API Reference
 description: Provides operations for non-patient DICOM instances.
 type: docs
-weight: 3340
+weight: 3370
 url: /net/aspose.medical.dicom.web/dicomwebnonpatientinstanceoperations/
 ---
 

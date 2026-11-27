@@ -3,7 +3,7 @@ title: UpdateWorkitemResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains an optional UPS status report returned after an update.
 type: docs
-weight: 4720
+weight: 4750
 url: /net/aspose.medical.dicom.web.transactions/updateworkitemresult/
 ---
 

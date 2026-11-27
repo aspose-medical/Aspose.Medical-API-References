@@ -3,7 +3,7 @@ title: IDicomWebWorkitemProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Persists UPS workitems while the built-in engine owns UPS validation and state transitions.
 type: docs
-weight: 3920
+weight: 3950
 url: /net/aspose.medical.dicom.web.providers/idicomwebworkitemprovider/
 ---
 

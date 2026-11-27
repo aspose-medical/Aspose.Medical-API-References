@@ -3,7 +3,7 @@ title: ChangeWorkitemState
 second_title: Aspose.Medical for .NET API Reference
 description: Changes the state of a UPS workitem.
 type: docs
-weight: 3930
+weight: 3960
 url: /net/aspose.medical.dicom.web.transactions/changeworkitemstate/
 ---
 

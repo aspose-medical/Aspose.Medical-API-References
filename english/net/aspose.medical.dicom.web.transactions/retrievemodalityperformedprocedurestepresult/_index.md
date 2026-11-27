@@ -3,7 +3,7 @@ title: RetrieveModalityPerformedProcedureStepResult
 second_title: Aspose.Medical for .NET API Reference
 description: Contains one modality performed procedure step.
 type: docs
-weight: 4170
+weight: 4200
 url: /net/aspose.medical.dicom.web.transactions/retrievemodalityperformedprocedurestepresult/
 ---
 

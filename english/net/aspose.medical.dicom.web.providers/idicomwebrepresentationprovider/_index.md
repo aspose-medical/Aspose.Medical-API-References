@@ -3,7 +3,7 @@ title: IDicomWebRepresentationProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Supplies rendered representations and declares the media types available for DICOMweb retrieval.
 type: docs
-weight: 3880
+weight: 3910
 url: /net/aspose.medical.dicom.web.providers/idicomwebrepresentationprovider/
 ---
 

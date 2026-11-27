@@ -33,6 +33,10 @@ public static GrayscaleRenderOptions? Create(PixelData pixelData)
 
 The [`GrayscaleRenderOptions`](../../grayscalerenderoptions) if options can be created or `null`.
 
+### Remarks
+
+When the dataset stores neither a usable window nor Smallest and Largest Image Pixel Value, the options describe the first frame: with up to 8 stored bits the window covers every possible value, which is the identity VOI transformation of [PS3.3 C.11.2](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.2.html); with more stored bits it covers the values present in the frame, Pixel Padding Value excluded.
+
 ### See Also
 
 * class [GrayscaleRenderOptions](../../grayscalerenderoptions)

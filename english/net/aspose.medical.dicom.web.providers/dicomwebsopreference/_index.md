@@ -3,7 +3,7 @@ title: DicomWebSopReference
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies one SOP Instance referenced by a storage commitment request or result.
 type: docs
-weight: 3750
+weight: 3780
 url: /net/aspose.medical.dicom.web.providers/dicomwebsopreference/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebSearchLevel
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies the DICOM information level represented by search candidates.
 type: docs
-weight: 3710
+weight: 3740
 url: /net/aspose.medical.dicom.web.providers/dicomwebsearchlevel/
 ---
 

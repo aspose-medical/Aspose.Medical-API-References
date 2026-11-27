@@ -3,7 +3,7 @@ title: DicomWebCriterionMatch
 second_title: Aspose.Medical for .NET API Reference
 description: Applies one compiled criterion to an attribute in the current dataset.
 type: docs
-weight: 3620
+weight: 3650
 url: /net/aspose.medical.dicom.web.providers/dicomwebcriterionmatch/
 ---
 

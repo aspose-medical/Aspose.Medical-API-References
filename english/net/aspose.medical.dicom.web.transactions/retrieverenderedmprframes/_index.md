@@ -3,7 +3,7 @@ title: RetrieveRenderedMprFrames
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves an MPR volume rendering of selected frames.
 type: docs
-weight: 4260
+weight: 4290
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedmprframes/
 ---
 

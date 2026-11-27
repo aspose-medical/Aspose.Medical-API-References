@@ -3,7 +3,7 @@ title: DicomWebResourceIdentifier
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies the DICOM resource selected by a standard transaction.
 type: docs
-weight: 3670
+weight: 3700
 url: /net/aspose.medical.dicom.web.providers/dicomwebresourceidentifier/
 ---
 

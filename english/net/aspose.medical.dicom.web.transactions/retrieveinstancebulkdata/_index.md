@@ -3,7 +3,7 @@ title: RetrieveInstanceBulkData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all bulk data in an instance.
 type: docs
-weight: 4110
+weight: 4140
 url: /net/aspose.medical.dicom.web.transactions/retrieveinstancebulkdata/
 ---
 

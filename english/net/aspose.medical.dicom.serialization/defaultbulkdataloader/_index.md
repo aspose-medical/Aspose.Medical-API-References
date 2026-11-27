@@ -3,7 +3,7 @@ title: DefaultBulkDataLoader
 second_title: Aspose.Medical for .NET API Reference
 description: Default implementation of IBulkDataLoader./ibulkdataloader that allows to load data from the source specified in Bulk Data element. This implementation allows to download data from file source and http using standard HttpClient without authorization.
 type: docs
-weight: 2890
+weight: 2910
 url: /net/aspose.medical.dicom.serialization/defaultbulkdataloader/
 ---
 

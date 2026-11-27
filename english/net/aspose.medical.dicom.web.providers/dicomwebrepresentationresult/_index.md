@@ -3,7 +3,7 @@ title: DicomWebRepresentationResult
 second_title: Aspose.Medical for .NET API Reference
 description: Provides response headers and a stream of encoded items for DICOMweb response packaging.
 type: docs
-weight: 3660
+weight: 3690
 url: /net/aspose.medical.dicom.web.providers/dicomwebrepresentationresult/
 ---
 

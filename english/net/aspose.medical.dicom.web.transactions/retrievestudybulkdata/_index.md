@@ -3,7 +3,7 @@ title: RetrieveStudyBulkData
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves all bulk data in a study.
 type: docs
-weight: 4380
+weight: 4410
 url: /net/aspose.medical.dicom.web.transactions/retrievestudybulkdata/
 ---
 

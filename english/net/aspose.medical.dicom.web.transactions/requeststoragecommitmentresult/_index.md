@@ -3,7 +3,7 @@ title: RequestStorageCommitmentResult
 second_title: Aspose.Medical for .NET API Reference
 description: Describes the accepted or completed storage commitment request.
 type: docs
-weight: 4030
+weight: 4060
 url: /net/aspose.medical.dicom.web.transactions/requeststoragecommitmentresult/
 ---
 

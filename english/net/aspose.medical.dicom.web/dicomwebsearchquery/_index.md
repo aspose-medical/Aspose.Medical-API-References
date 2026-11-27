@@ -3,7 +3,7 @@ title: DicomWebSearchQuery
 second_title: Aspose.Medical for .NET API Reference
 description: Normalizes common QIDO-RS UPS-RS NPI-RS and MWL-RS search controls while preserving DICOM match keys.
 type: docs
-weight: 3520
+weight: 3550
 url: /net/aspose.medical.dicom.web/dicomwebsearchquery/
 ---
 

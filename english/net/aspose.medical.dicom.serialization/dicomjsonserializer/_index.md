@@ -3,7 +3,7 @@ title: DicomJsonSerializer
 second_title: Aspose.Medical for .NET API Reference
 description: Serializes DICOM datasets and files to JSON and deserializes their JSON representations.
 type: docs
-weight: 2910
+weight: 2930
 url: /net/aspose.medical.dicom.serialization/dicomjsonserializer/
 ---
 

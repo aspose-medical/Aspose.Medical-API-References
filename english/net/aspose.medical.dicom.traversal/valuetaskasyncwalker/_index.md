@@ -3,7 +3,7 @@ title: ValueTaskAsyncWalker
 second_title: Aspose.Medical for .NET API Reference
 description: Represents an extensible asynchronous visitor that traverses a DICOM file or dataset and its nested datasets in depth-first order using ValueTask-based visit operations.
 type: docs
-weight: 3070
+weight: 3100
 url: /net/aspose.medical.dicom.traversal/valuetaskasyncwalker/
 ---
 

@@ -3,7 +3,7 @@ title: DicomWebStorageCommitmentOperations
 second_title: Aspose.Medical for .NET API Reference
 description: Provides RESTful storage commitment operations.
 type: docs
-weight: 3540
+weight: 3570
 url: /net/aspose.medical.dicom.web/dicomwebstoragecommitmentoperations/
 ---
 

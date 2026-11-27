@@ -3,7 +3,7 @@ title: TagExtensions
 second_title: Aspose.Medical for .NET API Reference
 description: Provide extension methods for Tag./tag.
 type: docs
-weight: 3020
+weight: 3050
 url: /net/aspose.medical.dicom.tags/tagextensions/
 ---
 

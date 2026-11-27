@@ -3,7 +3,7 @@ title: DicomWebHeaders
 second_title: Aspose.Medical for .NET API Reference
 description: Provides a case-insensitive read-only view of HTTP header fields and their ordered values.
 type: docs
-weight: 3300
+weight: 3330
 url: /net/aspose.medical.dicom.web/dicomwebheaders/
 ---
 

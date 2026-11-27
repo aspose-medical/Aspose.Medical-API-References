@@ -3,7 +3,7 @@ title: UpdateModalityPerformedProcedureStep
 second_title: Aspose.Medical for .NET API Reference
 description: Updates a modality performed procedure step.
 type: docs
-weight: 4690
+weight: 4720
 url: /net/aspose.medical.dicom.web.transactions/updatemodalityperformedprocedurestep/
 ---
 

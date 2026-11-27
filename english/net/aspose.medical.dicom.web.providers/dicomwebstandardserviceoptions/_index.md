@@ -3,7 +3,7 @@ title: DicomWebStandardServiceOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Controls bounded behavior shared by the built-in DICOMweb transaction engines.
 type: docs
-weight: 3760
+weight: 3790
 url: /net/aspose.medical.dicom.web.providers/dicomwebstandardserviceoptions/
 ---
 

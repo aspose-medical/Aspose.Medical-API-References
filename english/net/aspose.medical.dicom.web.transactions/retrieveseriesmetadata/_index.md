@@ -3,7 +3,7 @@ title: RetrieveSeriesMetadata
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves series metadata.
 type: docs
-weight: 4340
+weight: 4370
 url: /net/aspose.medical.dicom.web.transactions/retrieveseriesmetadata/
 ---
 

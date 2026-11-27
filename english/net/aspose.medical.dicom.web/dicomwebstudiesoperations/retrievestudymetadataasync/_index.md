@@ -26,6 +26,10 @@ public ValueTask<DicomWebClientStream<Dataset>> RetrieveStudyMetadataAsync(strin
 
 The server response containing the study metadata.
 
+### Remarks
+
+Bulk data that the server replaced with a reference (`BulkDataURI`) is not downloaded. Reading the values of such an element throws [`MedicalApiException`](../../../aspose.medical.errors/medicalapiexception) until [`BootstrapAsync`](../../../aspose.medical.dicom/dataset/bootstrapasync) or the `BootstrapAsync` method of the element has loaded it with [`BulkDataLoader`](../../dicomwebclientoptions/bulkdataloader). A response that contains such a reference cannot be read when no loader is set.
+
 ### See Also
 
 * class [DicomWebClientStream&lt;T&gt;](../../dicomwebclientstream-1)

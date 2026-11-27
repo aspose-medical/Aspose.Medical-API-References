@@ -3,7 +3,7 @@ title: RequestWorkitemCancellation
 second_title: Aspose.Medical for .NET API Reference
 description: Requests cancellation of a UPS workitem.
 type: docs
-weight: 4040
+weight: 4070
 url: /net/aspose.medical.dicom.web.transactions/requestworkitemcancellation/
 ---
 

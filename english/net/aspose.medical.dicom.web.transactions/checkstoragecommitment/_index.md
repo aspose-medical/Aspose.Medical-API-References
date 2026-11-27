@@ -3,7 +3,7 @@ title: CheckStorageCommitment
 second_title: Aspose.Medical for .NET API Reference
 description: Checks a storage commitment result.
 type: docs
-weight: 3950
+weight: 3980
 url: /net/aspose.medical.dicom.web.transactions/checkstoragecommitment/
 ---
 

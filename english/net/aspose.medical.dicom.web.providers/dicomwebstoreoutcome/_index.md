@@ -3,7 +3,7 @@ title: DicomWebStoreOutcome
 second_title: Aspose.Medical for .NET API Reference
 description: Identifies the outcome of storing one DICOM instance.
 type: docs
-weight: 3800
+weight: 3830
 url: /net/aspose.medical.dicom.web.providers/dicomwebstoreoutcome/
 ---
 

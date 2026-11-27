@@ -3,7 +3,7 @@ title: DicomWebQueryParameters
 second_title: Aspose.Medical for .NET API Reference
 description: Preserves the ordered repeated and valueless parameters in a DICOMweb query component.
 type: docs
-weight: 3400
+weight: 3430
 url: /net/aspose.medical.dicom.web/dicomwebqueryparameters/
 ---
 

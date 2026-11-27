@@ -3,7 +3,7 @@ title: DicomWebRenderOptions
 second_title: Aspose.Medical for .NET API Reference
 description: Configures rendering parameters and representation negotiation for rendered DICOMweb resources.
 type: docs
-weight: 3410
+weight: 3440
 url: /net/aspose.medical.dicom.web/dicomwebrenderoptions/
 ---
 

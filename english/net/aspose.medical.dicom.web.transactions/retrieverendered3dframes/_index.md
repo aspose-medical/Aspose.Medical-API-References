@@ -3,7 +3,7 @@ title: RetrieveRendered3DFrames
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a 3D volume rendering of selected frames.
 type: docs
-weight: 4200
+weight: 4230
 url: /net/aspose.medical.dicom.web.transactions/retrieverendered3dframes/
 ---
 

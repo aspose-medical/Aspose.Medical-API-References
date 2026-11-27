@@ -3,7 +3,7 @@ title: OpenNotificationConnection
 second_title: Aspose.Medical for .NET API Reference
 description: Opens a WebSocket notification connection.
 type: docs
-weight: 4010
+weight: 4040
 url: /net/aspose.medical.dicom.web.transactions/opennotificationconnection/
 ---
 

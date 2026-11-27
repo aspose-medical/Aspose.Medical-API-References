@@ -3,7 +3,7 @@ title: RetrieveRenderedInstance
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a rendered instance.
 type: docs
-weight: 4250
+weight: 4280
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedinstance/
 ---
 

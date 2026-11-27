@@ -3,7 +3,7 @@ title: StoreNonPatientInstances
 second_title: Aspose.Medical for .NET API Reference
 description: Stores non-patient instances in a category.
 type: docs
-weight: 4590
+weight: 4620
 url: /net/aspose.medical.dicom.web.transactions/storenonpatientinstances/
 ---
 

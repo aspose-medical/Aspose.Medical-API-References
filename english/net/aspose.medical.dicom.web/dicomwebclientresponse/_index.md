@@ -3,7 +3,7 @@ title: DicomWebClientResponse
 second_title: Aspose.Medical for .NET API Reference
 description: Owns an HTTP response and exposes its streamed DICOMweb payload until disposed.
 type: docs
-weight: 3230
+weight: 3260
 url: /net/aspose.medical.dicom.web/dicomwebclientresponse/
 ---
 
@@ -34,6 +34,7 @@ public sealed class DicomWebClientResponse : IAsyncDisposable, IDisposable
 | [EnsureSuccessStatusCode](../../aspose.medical.dicom.web/dicomwebclientresponse/ensuresuccessstatuscode)() | Throws when the response status is not successful. |
 | [ReadDatasetAsync](../../aspose.medical.dicom.web/dicomwebclientresponse/readdatasetasync)(CancellationToken) | Reads one metadata dataset from a DICOM JSON, Native DICOM Model XML, or multipart response. |
 | [ReadDatasetsAsync](../../aspose.medical.dicom.web/dicomwebclientresponse/readdatasetsasync)(CancellationToken) | Reads metadata datasets from a DICOM JSON array, Native DICOM Model XML, or multipart response. |
+| [ReadDatasetsLazyAsync](../../aspose.medical.dicom.web/dicomwebclientresponse/readdatasetslazyasync)(CancellationToken) | Reads metadata datasets, deferring external value initialization in single-part JSON and XML responses. |
 | [ReadDicomFileAsync](../../aspose.medical.dicom.web/dicomwebclientresponse/readdicomfileasync)(CancellationToken) | Reads one DICOM Part 10 response. |
 | [ReadDicomFilesAsync](../../aspose.medical.dicom.web/dicomwebclientresponse/readdicomfilesasync)(CancellationToken) | Streams DICOM Part 10 instances from a single-part or multipart retrieval response. |
 

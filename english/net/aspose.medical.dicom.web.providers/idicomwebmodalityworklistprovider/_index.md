@@ -3,7 +3,7 @@ title: IDicomWebModalityWorklistProvider
 second_title: Aspose.Medical for .NET API Reference
 description: Supplies modality scheduled procedure step candidates to the standard MWL-RS search engine.
 type: docs
-weight: 3850
+weight: 3880
 url: /net/aspose.medical.dicom.web.providers/idicomwebmodalityworklistprovider/
 ---
 

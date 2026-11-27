@@ -3,7 +3,7 @@ title: RetrieveRenderedStudy
 second_title: Aspose.Medical for .NET API Reference
 description: Retrieves a rendered study.
 type: docs
-weight: 4310
+weight: 4340
 url: /net/aspose.medical.dicom.web.transactions/retrieverenderedstudy/
 ---
 
