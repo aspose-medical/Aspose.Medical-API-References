@@ -2,6 +2,8 @@
 title: Aspose.Medical Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: medical
 url: /
 keywords: "Medical, DICOM, Healthcare, Aspose.Medical Features, documentation"
 description: "Aspose.Medical APIs for .NET developers, building powerful healthcare data processing applications."
