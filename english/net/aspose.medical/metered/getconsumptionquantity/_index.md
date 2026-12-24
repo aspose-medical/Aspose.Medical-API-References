@@ -3,7 +3,7 @@ title: GetConsumptionQuantity
 second_title: Aspose.Medical for .NET API Reference
 description: Gets consumption file size
 type: docs
-weight: 50
+weight: 60
 url: /net/aspose.medical/metered/getconsumptionquantity/
 ---
 

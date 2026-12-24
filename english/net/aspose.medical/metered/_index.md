@@ -25,8 +25,10 @@ public sealed class Metered
 
 | Name | Description |
 | --- | --- |
+| [GetAccessToken](../../aspose.medical/metered/getaccesstoken)() | Returns the access token of the active metered license. Save it after an online activation and pass it to [`SetMeteredKey`](./setmeteredkey) at the next start, so the application can start while the licensing services are temporarily unavailable. The token is valid for up to seven days. Store it as securely as the private key. |
 | [GetProductName](../../aspose.medical/metered/getproductname)() | Returns product name. |
-| [SetMeteredKey](../../aspose.medical/metered/setmeteredkey)(string, string) | Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again. |
+| [SetMeteredKey](../../aspose.medical/metered/setmeteredkey#setmeteredkey)(string, string) | Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again. |
+| [SetMeteredKey](../../aspose.medical/metered/setmeteredkey#setmeteredkey_1)(string, string, string) | Sets metered public and private key together with an access token saved after an earlier activation. The library first activates the license online, as [`SetMeteredKey`](./setmeteredkey) does. It uses the access token only when the licensing services are temporarily unavailable: a token that is still valid and belongs to these keys lets the application start without the services. |
 | static [GetConsumptionCredit](../../aspose.medical/metered/getconsumptioncredit)() | Gets consumption credit |
 | static [GetConsumptionQuantity](../../aspose.medical/metered/getconsumptionquantity)() | Gets consumption file size |
 | static [IsMeteredLicensed](../../aspose.medical/metered/ismeteredlicensed)() | Check whether metered is licensed |

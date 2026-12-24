@@ -3,7 +3,7 @@ title: GetProductName
 second_title: Aspose.Medical for .NET API Reference
 description: Returns product name.
 type: docs
-weight: 20
+weight: 30
 url: /net/aspose.medical/metered/getproductname/
 ---
 

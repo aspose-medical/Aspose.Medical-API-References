@@ -3,7 +3,7 @@ title: IsMeteredLicensed
 second_title: Aspose.Medical for .NET API Reference
 description: Check whether metered is licensed
 type: docs
-weight: 60
+weight: 70
 url: /net/aspose.medical/metered/ismeteredlicensed/
 ---
 

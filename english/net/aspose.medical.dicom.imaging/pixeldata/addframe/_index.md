@@ -17,7 +17,13 @@ public abstract void AddFrame(Span<byte> data)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | Span`1 | Frame Byte buffer to be added. |
+| data | Span`1 | Frame Byte buffer to be added; it is copied. |
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [MedicalApiException](../../../aspose.medical.errors/medicalapiexception) | The pixel data is native, and it ends before its last frame does, or the frame is cut short and the value would need a padding byte that could not be told from a sample. |
 
 ### See Also
 
